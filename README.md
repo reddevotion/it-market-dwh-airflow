@@ -46,6 +46,19 @@ An end-to-end Data Engineering & Analytics project analyzing **25,114 IT job pos
              (Live PostgreSQL DWH with CSV Cloud Fallback)
 ```
 
+### Pipeline & Dashboard Previews
+
+#### Apache Airflow Orchestration (8-Task Fan-Out / Fan-In DAG)
+![Apache Airflow DAG](images/airflow_dag_success.png)
+
+#### Streamlit Community Cloud Interactive Dashboard
+
+| Top View: Role KPIs & Skill Salary Premium | Bottom View: Yearly Demand & Remote Work Trend |
+| :---: | :---: |
+| ![Streamlit KPIs & Skills](images/streamlit_dashboard_top.png) | ![Streamlit Yearly Trends](images/streamlit_dashboard_bottom.png) |
+
+---
+
 ### Engineering & Analytical Highlights
 1. **3-Layer DWH Modeling (`PostgreSQL 16`):**
    * **`raw` Layer:** Schema-resilient staging table ingesting raw CSV records without type-casting failures (`sql/01_raw_layer.sql`).
@@ -80,6 +93,7 @@ it-market-dwh-airflow/
 │   ├── 03b_dm_skill_premium.sql   # Data Mart: skill penetration & salary premium (%)
 │   ├── 03c_dm_yearly_trends.sql   # Data Mart: YoY demand & remote share trends (LAG)
 │   └── 04_dq_dm_checks.sql        # Post-mart Data Quality validation
+├── images/                        # Airflow DAG & Streamlit dashboard screenshots
 ├── marts_data/                    # Pre-aggregated Data Marts powering cloud fallback
 ├── app.py                         # Interactive Streamlit + Plotly dashboard
 ├── requirements.txt               # Production dependencies

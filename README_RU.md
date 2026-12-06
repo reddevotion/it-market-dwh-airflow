@@ -45,6 +45,18 @@
                 [Интерактивный дашборд: Streamlit + Plotly]
           (Прямое подключение к PostgreSQL + CSV-резерв для облака)
 ```
+### Визуализация пайплайна и дашборда
+
+#### Оркестрация в Apache Airflow (8-задачный Fan-Out / Fan-In DAG)
+![Граф Apache Airflow](images/airflow_dag_success.png)
+
+#### Интерактивный дашборд в Streamlit Community Cloud
+
+| Верхний блок: KPI роли и зарплата по навыкам | Нижний блок: Годовая динамика и доля удалёнки |
+| :---: | :---: |
+| ![Streamlit KPI и навыки](images/streamlit_dashboard_top.png) | ![Streamlit динамика по годам](images/streamlit_dashboard_bottom.png) |
+
+---
 
 ### Ключевые инженерные и аналитические решения
 1. **Трёхслойная архитектура DWH (`PostgreSQL 16`):**
@@ -80,6 +92,7 @@ it-market-dwh-airflow/
 │   ├── 03b_dm_skill_premium.sql   # Витрина: спрос и зарплатная премия за навыки (%)
 │   ├── 03c_dm_yearly_trends.sql   # Витрина: годовая динамика спроса и удалёнки (LAG)
 │   └── 04_dq_dm_checks.sql        # Post-mart валидация витрин
+├── images/                        # Airflow DAG & Streamlit скриншоты
 ├── marts_data/                    # Предрассчитанные витрины для облачного деплоя
 ├── app.py                         # Интерактивный дашборд на Streamlit + Plotly
 ├── requirements.txt               # Зависимости приложения
