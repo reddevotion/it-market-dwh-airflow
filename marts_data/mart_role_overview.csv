@@ -1,0 +1,300 @@
+job_title,position_level,work_format,vacancies_count,vacancies_with_pay,median_salary,p75_salary,avg_applicants,avg_exp_required,market_share_pct,level_rank_in_role
+Software Engineer,Mid-Senior level,Onsite,3307,330,138500.0,172375.0,5.6,5.4,13.17,1
+Data Engineer,Mid-Senior level,Onsite,2088,160,128250.0,152500.0,6.5,5.4,8.31,1
+Software Engineer,Associate,Onsite,1947,107,127000.0,156000.0,4.5,3.7,7.75,2
+Software Engineer,Entry level,Onsite,1489,76,95750.0,122125.0,16.2,1.7,5.93,3
+Ux Researcher,Mid-Senior level,Onsite,803,15,139500.0,151000.0,1.1,5.5,3.2,1
+Business Analyst,Mid-Senior level,Onsite,795,113,104500.0,120500.0,24.6,5.3,3.17,1
+Data Scientist,Mid-Senior level,Remote,750,2,152250.0,173125.0,2.6,5.3,2.99,1
+Business Analyst,Associate,Onsite,713,71,77000.0,85250.0,14.2,3.7,2.84,2
+Developer,Mid-Senior level,Remote,646,7,123500.0,135250.0,0.5,5.4,2.57,1
+Data Scientist,Mid-Senior level,Onsite,595,65,153000.0,176500.0,25.4,5.4,2.37,2
+Software Engineer,Mid-Senior level,Remote,550,37,128500.0,149500.0,4.3,5.5,2.19,4
+Data Analyst,Mid-Senior level,Onsite,546,53,93500.0,108500.0,34.3,5.4,2.17,1
+Developer,Mid-Senior level,Onsite,489,32,123750.0,156125.0,6.2,5.3,1.95,2
+Data Analyst,Associate,Onsite,423,48,80500.0,89875.0,32.5,3.7,1.68,2
+Data Engineer,Associate,Onsite,414,20,131250.0,145250.0,7.8,3.8,1.65,2
+Software Engineer,Entry level,Remote,387,26,94750.0,117625.0,7.8,1.7,1.54,5
+Data Engineer,Entry level,Onsite,378,22,98000.0,106500.0,8.6,1.7,1.51,3
+Business Analyst,Associate,Remote,360,15,88500.0,94000.0,5.3,3.7,1.43,3
+Software Engineer,Associate,Remote,343,28,143750.0,171125.0,2.6,3.7,1.37,6
+Data Engineer,Mid-Senior level,Remote,331,12,138750.0,156500.0,4.2,5.4,1.32,4
+Data Scientist,Associate,Onsite,284,16,118000.0,146250.0,23.4,3.7,1.13,3
+Senior Analyst,Associate,Onsite,270,14,89500.0,98125.0,6.0,3.6,1.08,1
+Data Analyst,Entry level,Onsite,263,15,71000.0,79250.0,35.9,1.7,1.05,3
+Data Scientist,Entry level,Onsite,239,6,100500.0,111000.0,23.2,1.7,0.95,4
+Product Manager,Mid-Senior level,Onsite,235,22,137250.0,156875.0,8.3,5.4,0.94,1
+Software Development Engineer,Mid-Senior level,Onsite,219,5,122500.0,139000.0,7.6,5.5,0.87,1
+Systems Analyst,Associate,Onsite,203,23,94000.0,96500.0,7.6,3.7,0.81,1
+Data Architect,Mid-Senior level,Onsite,182,5,132000.0,142500.0,2.6,5.6,0.72,1
+Software Developer,Mid-Senior level,Onsite,170,26,102500.0,117250.0,7.5,5.5,0.68,1
+Software Development Engineer,Associate,Onsite,156,3,105500.0,105750.0,3.6,3.9,0.62,2
+Developer,Entry level,Onsite,149,4,59750.0,68875.0,3.6,1.6,0.59,3
+Machine Learning Engineer,Mid-Senior level,Onsite,142,25,160500.0,187000.0,23.9,5.3,0.57,1
+Software Developer,Entry level,Onsite,137,9,90000.0,92500.0,22.3,1.6,0.55,2
+Data Analyst,Associate,Remote,126,4,67500.0,76250.0,11.9,3.7,0.5,4
+Developer,Entry level,Remote,124,3,91500.0,102500.0,2.6,1.7,0.49,4
+Systems Analyst,Mid-Senior level,Onsite,124,8,98250.0,110125.0,10.9,5.5,0.49,2
+Data Engineer,Associate,Remote,111,5,131500.0,142500.0,4.4,3.5,0.44,5
+Data Engineer,Entry level,Remote,107,1,92000.0,92000.0,2.7,1.7,0.43,6
+Financial Analyst,Associate,Onsite,103,14,79500.0,92750.0,15.8,3.8,0.41,1
+Financial Analyst,Mid-Senior level,Onsite,100,10,77750.0,83125.0,21.7,5.5,0.4,2
+Senior Analyst,Mid-Senior level,Onsite,98,6,100500.0,121375.0,12.9,5.2,0.39,2
+Business Intelligence Analyst,Associate,Onsite,93,6,83000.0,97250.0,23.5,3.7,0.37,1
+Product Manager,Associate,Onsite,89,11,149500.0,160000.0,7.0,3.8,0.35,2
+Operations Analyst,Associate,Onsite,87,3,65000.0,67750.0,19.6,3.8,0.35,1
+Software Development Engineer,Entry level,Onsite,77,4,118250.0,125125.0,13.2,1.6,0.31,3
+Ux Researcher,Associate,Onsite,74,3,102500.0,127000.0,8.0,3.6,0.29,2
+Analytics Engineer,Mid-Senior level,Onsite,74,3,153000.0,163500.0,5.1,5.6,0.29,1
+User Experience Researcher,Mid-Senior level,Onsite,73,7,113500.0,128500.0,7.7,5.0,0.29,1
+Business System Analyst,Mid-Senior level,Onsite,72,19,104500.0,110750.0,28.4,5.4,0.29,1
+Operations Analyst,Mid-Senior level,Onsite,70,3,81000.0,81750.0,8.3,5.1,0.28,2
+Machine Learning Engineer,Associate,Onsite,69,4,127500.0,140000.0,10.5,3.9,0.27,2
+Marketing Analyst,Associate,Onsite,69,11,66500.0,73250.0,6.7,3.6,0.27,1
+Systems Analyst,Associate,Remote,68,9,79500.0,88500.0,7.9,3.6,0.27,3
+Data Analyst,Entry level,Remote,68,5,67000.0,90500.0,18.8,1.5,0.27,5
+Product Manager,Entry level,Onsite,65,4,90750.0,110375.0,12.4,1.7,0.26,3
+Data Scientist,Entry level,Remote,62,0,,,15.5,1.5,0.25,5
+Developer,Associate,Onsite,60,1,91000.0,91000.0,6.7,3.8,0.24,5
+Product Analyst,Mid-Senior level,Onsite,58,13,81500.0,84000.0,7.2,5.8,0.23,1
+Product Manager,Mid-Senior level,Remote,57,1,142500.0,142500.0,3.2,5.2,0.23,4
+Software Developer,Associate,Onsite,54,4,97000.0,110125.0,14.4,3.7,0.22,3
+Product Owner,Director,Onsite,53,1,84000.0,84000.0,3.4,8.3,0.21,1
+Business Intelligence Analyst,Mid-Senior level,Onsite,53,8,95500.0,108500.0,29.6,5.6,0.21,2
+Software Engineer,Internship,Onsite,51,0,,,20.7,0.4,0.2,7
+Business Analyst,Mid-Senior level,Remote,51,8,95500.0,121125.0,33.0,5.4,0.2,4
+Data Analyst,Mid-Senior level,Remote,50,5,84500.0,129500.0,22.0,5.4,0.2,6
+Compensation Analyst,Mid-Senior level,Onsite,49,5,83000.0,95500.0,3.3,5.2,0.2,1
+Sales Engineer,Entry level,Onsite,47,0,,,2.7,1.6,0.19,1
+Senior Analyst,Associate,Remote,47,3,71000.0,71750.0,4.5,3.7,0.19,3
+Product Analyst,Associate,Onsite,45,4,86250.0,91625.0,13.0,4.0,0.18,2
+Research Scientist,Associate,Onsite,44,1,100000.0,100000.0,12.7,3.8,0.18,1
+Operations Analyst,Associate,Remote,44,2,59250.0,66875.0,3.3,3.7,0.18,3
+Software Developer,Entry level,Remote,44,8,77500.0,85000.0,8.6,1.7,0.18,4
+Software Developer,Mid-Senior level,Remote,44,5,100000.0,104000.0,5.8,5.9,0.18,4
+Data Scientist,Associate,Remote,40,1,64000.0,64000.0,11.6,3.7,0.16,6
+Business Consultant,Associate,Onsite,39,0,,,1.2,3.5,0.16,1
+Business Analyst,Entry level,Onsite,39,7,59500.0,68750.0,33.4,1.7,0.16,5
+Data Infrastructure Engineer,Associate,Onsite,38,0,,,1.1,4.1,0.15,1
+Sales Engineer,Mid-Senior level,Onsite,38,3,162500.0,168750.0,2.9,4.8,0.15,2
+Quality Assurance Analyst,Entry level,Onsite,37,0,,,29.6,1.4,0.15,1
+Financial Planning Analyst,Mid-Senior level,Onsite,36,2,91250.0,97625.0,4.8,5.0,0.14,1
+System Engineer,Mid-Senior level,Onsite,35,9,116500.0,141000.0,11.7,5.1,0.14,1
+Senior Analyst,Entry level,Onsite,35,1,55500.0,55500.0,3.1,1.8,0.14,4
+Research Analyst,Associate,Onsite,34,2,93750.0,116125.0,14.5,3.9,0.14,1
+Business Process Analyst,Associate,Onsite,34,7,75000.0,90000.0,17.9,3.6,0.14,1
+User Experience Researcher,Associate,Onsite,33,1,94500.0,94500.0,12.8,3.7,0.13,2
+System Engineer,Entry level,Onsite,32,0,,,4.8,1.9,0.13,2
+Analytics Engineer,Entry level,Onsite,32,2,114750.0,120625.0,21.3,1.9,0.13,2
+Quality Assurance Analyst,Mid-Senior level,Onsite,31,7,71500.0,98500.0,34.9,5.7,0.12,2
+Operations Manager,Associate,Onsite,31,1,61000.0,61000.0,7.6,3.4,0.12,1
+Compliance Analyst,Mid-Senior level,Onsite,31,0,,,2.8,5.5,0.12,1
+Senior Compensation Consultant,Associate,Onsite,30,0,,,0.4,3.8,0.12,1
+Marketing Analyst,Mid-Senior level,Onsite,30,12,102750.0,114375.0,8.0,5.5,0.12,2
+Software Engineer,Director,Onsite,29,4,138500.0,184875.0,5.1,8.8,0.12,8
+Product Owner,Mid-Senior level,Onsite,28,3,105500.0,105500.0,16.8,5.0,0.11,2
+Analytics Manager,Mid-Senior level,Onsite,28,2,125500.0,130250.0,7.2,5.5,0.11,1
+Business Intelligence Analyst,Associate,Remote,28,1,69500.0,69500.0,13.9,3.8,0.11,3
+Operations Manager,Mid-Senior level,Onsite,28,1,114500.0,114500.0,16.3,5.9,0.11,2
+Operations Analyst,Entry level,Onsite,26,2,62250.0,62625.0,15.1,1.7,0.1,4
+Quality Assurance Analyst,Associate,Onsite,26,3,77500.0,80250.0,38.6,4.0,0.1,3
+Business Analyst,Director,Onsite,26,1,79500.0,79500.0,28.1,8.1,0.1,6
+Compensation Analyst,Associate,Onsite,25,1,74000.0,74000.0,7.5,3.9,0.1,2
+Solutions Engineer,Mid-Senior level,Onsite,25,0,,,1.4,5.4,0.1,1
+Digital Analyst,Entry level,Onsite,25,0,,,6.4,1.5,0.1,1
+Software Development Engineer,Entry level,Remote,24,1,114500.0,114500.0,12.3,1.5,0.1,4
+Data Warehouse Engineer,Mid-Senior level,Onsite,24,6,126250.0,157875.0,8.9,5.4,0.1,1
+Software Development Engineer,Mid-Senior level,Remote,23,3,85000.0,107000.0,3.7,5.6,0.09,5
+Database Engineer,Mid-Senior level,Onsite,23,5,136000.0,151500.0,8.6,4.4,0.09,1
+Data Engineer,Director,Onsite,23,0,,,10.5,9.6,0.09,7
+Compliance Engineer,Mid-Senior level,Onsite,23,0,,,0.3,5.3,0.09,1
+Developer,Associate,Remote,22,0,,,6.5,3.9,0.09,6
+Network Analyst,Mid-Senior level,Remote,22,0,,,1.4,4.9,0.09,1
+Research Scientist,Mid-Senior level,Onsite,22,3,174500.0,179250.0,10.2,4.9,0.09,2
+Solutions Engineer,Entry level,Onsite,21,3,134500.0,140750.0,4.3,1.6,0.08,2
+User Experience Researcher,Mid-Senior level,Remote,21,0,,,0.9,5.3,0.08,3
+Research Analyst,Mid-Senior level,Onsite,21,0,,,6.8,5.3,0.08,2
+Quality Engineer,Entry level,Onsite,21,0,,,7.1,1.5,0.08,1
+Data Science Manager,Mid-Senior level,Onsite,20,1,133500.0,133500.0,5.8,5.6,0.08,1
+Product Manager,Associate,Remote,20,1,114000.0,114000.0,2.5,4.1,0.08,5
+Pricing Analyst,Associate,Remote,20,1,80500.0,80500.0,1.4,3.4,0.08,1
+Devops Engineer,Mid-Senior level,Onsite,20,2,112250.0,119125.0,16.5,5.4,0.08,1
+Data Infrastructure Engineer,Mid-Senior level,Onsite,19,0,,,6.7,5.4,0.08,2
+Solutions Engineer,Associate,Remote,19,0,,,0.2,3.7,0.08,3
+Analytics Engineer,Associate,Onsite,19,1,130000.0,130000.0,4.2,3.6,0.08,3
+Quality Engineer,Entry level,Remote,19,0,,,1.9,1.6,0.08,2
+Quality Engineer,Mid-Senior level,Onsite,19,1,89500.0,89500.0,7.6,5.3,0.08,2
+Machine Learning Engineer,Associate,Remote,18,0,,,0.2,3.4,0.07,3
+Data Architect,Associate,Onsite,17,0,,,2.8,3.3,0.07,2
+Machine Learning Engineer,Entry level,Onsite,17,1,131500.0,131500.0,12.2,1.5,0.07,4
+Data Scientist,Director,Onsite,17,5,189000.0,199000.0,9.2,9.6,0.07,7
+Full Stack Engineer,Mid-Senior level,Onsite,17,1,124000.0,124000.0,14.0,6.1,0.07,1
+Machine Learning Engineer,Entry level,Remote,16,1,186000.0,186000.0,7.4,1.9,0.06,5
+Devops Engineer,Associate,Onsite,16,0,,,6.2,3.4,0.06,2
+Financial Analyst,Associate,Remote,16,0,,,8.7,3.5,0.06,3
+Machine Learning Engineer,Mid-Senior level,Remote,16,0,,,5.4,5.9,0.06,5
+Sales Engineer,Associate,Onsite,15,0,,,2.0,3.5,0.06,3
+Business System Analyst,Associate,Onsite,15,1,84000.0,84000.0,12.5,4.0,0.06,2
+Marketing Analyst,Entry level,Onsite,15,1,88000.0,88000.0,7.5,1.8,0.06,3
+Business Process Analyst,Mid-Senior level,Onsite,14,4,124250.0,138375.0,12.8,5.1,0.06,2
+Database Engineer,Associate,Onsite,13,0,,,2.5,3.5,0.05,2
+Business Analyst,Entry level,Remote,13,0,,,15.9,1.8,0.05,7
+Compliance Analyst,Associate,Onsite,13,2,72500.0,74000.0,9.3,4.2,0.05,2
+Solutions Engineer,Associate,Onsite,12,1,103000.0,103000.0,9.2,3.5,0.05,4
+Product Manager,Entry level,Remote,12,1,80500.0,80500.0,5.2,1.7,0.05,6
+Digital Analyst,Associate,Onsite,11,0,,,13.1,4.1,0.04,2
+Credit Analyst,Mid-Senior level,Onsite,11,0,,,21.3,4.5,0.04,1
+Data Science Engineer,Mid-Senior level,Onsite,11,2,131250.0,143625.0,8.5,5.5,0.04,1
+Sales Analyst,Associate,Onsite,11,0,,,0.9,4.5,0.04,1
+Quality Engineer,Associate,Onsite,11,0,,,7.6,3.7,0.04,4
+Pricing Analyst,Mid-Senior level,Onsite,11,1,83500.0,83500.0,7.4,5.2,0.04,2
+Digital Analyst,Mid-Senior level,Onsite,11,1,117000.0,117000.0,11.7,5.7,0.04,2
+Product Analyst,Entry level,Onsite,10,0,,,40.3,1.2,0.04,3
+Software Developer,Associate,Remote,10,0,,,7.7,4.3,0.04,6
+Database Engineer,Entry level,Onsite,9,0,,,2.2,1.4,0.04,3
+Data Architect,Associate,Remote,9,0,,,0.7,3.2,0.04,3
+Systems Analyst,Mid-Senior level,Remote,9,4,89500.0,111875.0,13.8,6.1,0.04,4
+System Engineer,Associate,Onsite,9,0,,,6.3,3.6,0.04,3
+Business Intelligence Developer,Mid-Senior level,Onsite,9,2,105250.0,110125.0,34.3,5.4,0.04,1
+Compensation Analyst,Associate,Remote,9,2,56000.0,59000.0,3.2,3.6,0.04,3
+Product Analyst,Mid-Senior level,Remote,8,0,,,10.8,6.4,0.03,4
+Pricing Analyst,Associate,Onsite,8,0,,,6.3,3.5,0.03,3
+Ux Researcher,Associate,Remote,8,0,,,5.0,3.9,0.03,3
+Business Intelligence Developer,Associate,Onsite,8,1,119500.0,119500.0,17.5,3.8,0.03,2
+Credit Analyst,Associate,Onsite,8,0,,,39.9,3.8,0.03,2
+Data Quality Analyst,Associate,Onsite,8,1,65000.0,65000.0,25.0,3.5,0.03,1
+Product Owner,Director,Remote,8,0,,,6.5,8.3,0.03,3
+Business Analyst,Internship,Onsite,7,5,42000.0,44000.0,10.3,0.6,0.03,8
+Senior Analyst,Mid-Senior level,Remote,7,0,,,6.9,5.9,0.03,5
+Software Development Engineer,Associate,Remote,7,2,133500.0,151500.0,2.7,3.6,0.03,6
+Financial Analyst,Mid-Senior level,Remote,7,0,,,17.7,4.9,0.03,4
+Data Scientist,Internship,Onsite,7,4,121750.0,143375.0,15.9,0.3,0.03,8
+Developer,Executive,Onsite,6,1,142500.0,142500.0,4.3,15.8,0.02,7
+Full Stack Engineer,Associate,Onsite,6,1,99000.0,99000.0,2.5,4.5,0.02,2
+Developer,Director,Onsite,6,0,,,12.5,8.3,0.02,7
+Marketing Analyst,Associate,Remote,6,0,,,5.5,2.8,0.02,4
+Database Engineer,Mid-Senior level,Remote,6,0,,,5.3,7.3,0.02,4
+Operations Analyst,Entry level,Remote,6,1,63000.0,63000.0,7.0,1.0,0.02,5
+Product Owner,Associate,Onsite,6,2,68750.0,70625.0,12.5,4.0,0.02,4
+Data Quality Analyst,Mid-Senior level,Onsite,6,2,71750.0,75875.0,21.2,4.8,0.02,2
+Business System Analyst,Associate,Remote,6,0,,,5.8,3.7,0.02,3
+Business Process Analyst,Associate,Remote,6,1,61000.0,61000.0,31.3,3.5,0.02,3
+Business Intelligence Analyst,Entry level,Onsite,6,1,79000.0,79000.0,24.2,2.7,0.02,4
+Analytics Engineer,Associate,Remote,6,0,,,3.5,3.5,0.02,4
+Ux Researcher,Mid-Senior level,Remote,5,1,138000.0,138000.0,4.2,6.0,0.02,4
+Data Warehouse Engineer,Entry level,Onsite,5,1,125000.0,125000.0,25.2,1.6,0.02,2
+Quality Assurance Analyst,Entry level,Remote,5,1,70000.0,70000.0,26.8,1.4,0.02,4
+Financial Analyst,Entry level,Onsite,5,0,,,14.8,2.4,0.02,5
+Data Quality Analyst,Entry level,Onsite,5,0,,,22.8,0.8,0.02,3
+Machine Learning Engineer,Director,Onsite,5,4,235500.0,288000.0,33.8,9.2,0.02,7
+Data Analyst,Internship,Onsite,5,0,,,40.0,0.2,0.02,7
+Product Analyst,Associate,Remote,5,1,85500.0,85500.0,10.8,3.2,0.02,5
+Marketing Analyst,Mid-Senior level,Remote,5,0,,,18.2,5.4,0.02,5
+Financial Analyst,Entry level,Remote,5,2,59500.0,60500.0,36.2,1.6,0.02,5
+Devops Engineer,Entry level,Onsite,5,0,,,8.8,2.2,0.02,3
+Systems Analyst,Entry level,Onsite,5,0,,,9.2,2.0,0.02,5
+Research Scientist,Internship,Onsite,4,0,,,0.5,0.5,0.02,3
+Product Owner,Mid-Senior level,Remote,4,0,,,15.5,4.8,0.02,5
+Data Quality Analyst,Entry level,Remote,4,0,,,30.0,0.8,0.02,4
+Data Engineer,Executive,Onsite,4,0,,,6.5,15.0,0.02,8
+Research Scientist,Mid-Senior level,Remote,4,0,,,1.0,4.0,0.02,3
+Software Engineer,Internship,Remote,4,2,87500.0,94000.0,30.3,0.0,0.02,9
+Software Engineer,Executive,Onsite,4,0,,,10.5,15.0,0.02,9
+Business Intelligence Analyst,Mid-Senior level,Remote,4,2,84000.0,90750.0,24.5,5.8,0.02,5
+Full Stack Engineer,Entry level,Onsite,4,1,146500.0,146500.0,2.8,2.3,0.02,3
+Sales Analyst,Associate,Remote,4,0,,,1.5,3.8,0.02,2
+System Engineer,Entry level,Remote,4,0,,,14.8,2.5,0.02,4
+Data Science Engineer,Associate,Onsite,4,0,,,29.3,3.5,0.02,2
+Systems Analyst,Entry level,Remote,4,2,62750.0,63875.0,5.8,1.5,0.02,6
+Data Warehouse Engineer,Director,Onsite,4,0,,,1.5,9.5,0.02,3
+Senior Analyst,Director,Onsite,4,0,,,5.3,10.0,0.02,6
+Sales Analyst,Mid-Senior level,Onsite,3,2,72000.0,73500.0,13.3,7.7,0.01,3
+Solutions Engineer,Entry level,Remote,3,0,,,7.0,1.0,0.01,5
+User Experience Researcher,Associate,Remote,3,0,,,15.0,4.7,0.01,4
+Ux Researcher,Director,Onsite,3,0,,,5.7,7.3,0.01,5
+Data Warehouse Engineer,Associate,Onsite,3,0,,,3.7,3.7,0.01,4
+Data Science Manager,Director,Onsite,3,3,173000.0,195750.0,9.0,7.3,0.01,2
+Quality Engineer,Associate,Remote,3,0,,,37.3,4.7,0.01,5
+Business System Analyst,Mid-Senior level,Remote,3,0,,,21.7,5.3,0.01,4
+Data Analyst,Director,Onsite,3,0,,,10.7,8.0,0.01,8
+Data Scientist,Executive,Onsite,3,1,183500.0,183500.0,24.0,8.3,0.01,9
+Database Engineer,Entry level,Remote,3,0,,,4.0,1.7,0.01,5
+Research Scientist,Director,Onsite,3,0,,,5.0,10.0,0.01,5
+Full Stack Engineer,Mid-Senior level,Remote,3,1,94500.0,94500.0,5.3,6.3,0.01,4
+Full Stack Engineer,Associate,Remote,3,0,,,0.0,3.7,0.01,4
+Product Manager,Director,Onsite,3,1,122500.0,122500.0,5.7,9.3,0.01,7
+Analytics Engineer,Entry level,Remote,2,0,,,4.5,1.5,0.01,5
+Research Analyst,Associate,Remote,2,0,,,20.5,2.5,0.01,3
+Data Engineer,Executive,Remote,2,0,,,8.5,17.5,0.01,9
+Data Engineer,Internship,Onsite,2,0,,,14.5,0.0,0.01,9
+Sales Analyst,Mid-Senior level,Remote,2,0,,,3.5,5.5,0.01,4
+Business Analyst,Executive,Onsite,2,1,125500.0,125500.0,1.0,15.0,0.01,9
+Business Analyst,Executive,Remote,2,0,,,5.5,17.5,0.01,9
+Financial Planning Analyst,Associate,Onsite,2,0,,,23.5,3.0,0.01,2
+Compensation Analyst,Director,Onsite,2,1,112000.0,112000.0,9.0,12.0,0.01,4
+Systems Analyst,Director,Onsite,2,1,105500.0,105500.0,27.5,10.0,0.01,7
+Network Analyst,Entry level,Onsite,2,0,,,1.5,1.0,0.01,2
+Data Architect,Mid-Senior level,Remote,2,0,,,1.0,5.5,0.01,4
+Data Architect,Director,Onsite,2,0,,,9.5,8.0,0.01,4
+Compliance Analyst,Entry level,Onsite,2,0,,,12.5,1.5,0.01,3
+Research Scientist,Associate,Remote,2,0,,,13.5,3.0,0.01,6
+Business Process Analyst,Entry level,Onsite,2,1,85500.0,85500.0,39.5,2.0,0.01,4
+Business Intelligence Developer,Associate,Remote,2,0,,,10.5,3.5,0.01,3
+Data Scientist,Internship,Remote,1,0,,,55.0,0.0,0.0,10
+Database Engineer,Director,Onsite,1,0,,,5.0,10.0,0.0,6
+Data Science Engineer,Director,Onsite,1,0,,,1.0,8.0,0.0,3
+Network Analyst,Associate,Onsite,1,0,,,14.0,4.0,0.0,3
+Data Quality Analyst,Associate,Remote,1,0,,,7.0,4.0,0.0,5
+Database Engineer,Associate,Remote,1,0,,,0.0,4.0,0.0,6
+Product Owner,Associate,Remote,1,1,92500.0,92500.0,19.0,5.0,0.0,6
+Quality Assurance Analyst,Associate,Remote,1,0,,,2.0,5.0,0.0,5
+Quality Assurance Analyst,Mid-Senior level,Remote,1,0,,,47.0,6.0,0.0,5
+Marketing Analyst,Entry level,Remote,1,0,,,0.0,2.0,0.0,6
+Data Infrastructure Engineer,Entry level,Onsite,1,0,,,0.0,3.0,0.0,3
+Data Engineer,Director,Remote,1,0,,,0.0,12.0,0.0,11
+Quality Engineer,Mid-Senior level,Remote,1,0,,,16.0,4.0,0.0,6
+Data Engineer,Internship,Remote,1,0,,,11.0,0.0,0.0,11
+Research Analyst,Entry level,Onsite,1,0,,,70.0,1.0,0.0,4
+Research Analyst,Director,Onsite,1,0,,,41.0,6.0,0.0,4
+Research Analyst,Entry level,Remote,1,0,,,0.0,0.0,0.0,4
+Research Scientist,Entry level,Onsite,1,0,,,1.0,3.0,0.0,7
+Sales Analyst,Director,Remote,1,0,,,10.0,8.0,0.0,5
+Data Architect,Executive,Onsite,1,0,,,1.0,15.0,0.0,6
+Data Architect,Entry level,Remote,1,0,,,0.0,2.0,0.0,6
+Data Architect,Entry level,Onsite,1,0,,,12.0,2.0,0.0,6
+Sales Engineer,Associate,Remote,1,0,,,4.0,3.0,0.0,4
+Sales Engineer,Entry level,Remote,1,0,,,1.0,0.0,0.0,4
+Data Analyst,Executive,Onsite,1,0,,,34.0,15.0,0.0,9
+Senior Analyst,Entry level,Remote,1,0,,,20.0,3.0,0.0,7
+Senior Analyst,Executive,Remote,1,0,,,7.0,15.0,0.0,7
+Credit Analyst,Mid-Senior level,Remote,1,0,,,5.0,5.0,0.0,3
+Credit Analyst,Entry level,Remote,1,0,,,42.0,2.0,0.0,3
+Devops Engineer,Entry level,Remote,1,0,,,1.0,2.0,0.0,4
+Devops Engineer,Mid-Senior level,Remote,1,0,,,0.0,6.0,0.0,4
+Digital Analyst,Entry level,Remote,1,1,64000.0,64000.0,13.0,3.0,0.0,4
+Compliance Analyst,Mid-Senior level,Remote,1,0,,,15.0,7.0,0.0,4
+Compliance Analyst,Associate,Remote,1,0,,,11.0,3.0,0.0,4
+Compliance Analyst,Director,Onsite,1,0,,,8.0,8.0,0.0,4
+Digital Analyst,Mid-Senior level,Remote,1,0,,,14.0,6.0,0.0,4
+Full Stack Engineer,Director,Onsite,1,0,,,8.0,6.0,0.0,6
+Business System Analyst,Entry level,Onsite,1,1,131500.0,131500.0,35.0,1.0,0.0,5
+Business System Analyst,Entry level,Remote,1,0,,,2.0,0.0,0.0,5
+Ux Researcher,Entry level,Onsite,1,0,,,10.0,2.0,0.0,6
+Ux Researcher,Associate,Hybrid,1,0,,,10.0,3.0,0.0,6
+Software Engineer,Director,Remote,1,1,163500.0,163500.0,2.0,8.0,0.0,11
+Solutions Engineer,Mid-Senior level,Remote,1,0,,,0.0,6.0,0.0,6
+Ux Researcher,Entry level,Remote,1,0,,,9.0,2.0,0.0,6
+Business Analyst,Director,Remote,1,0,,,1.0,12.0,0.0,11
+Digital Analyst,Associate,Remote,1,0,,,2.0,3.0,0.0,4
+System Engineer,Mid-Senior level,Remote,1,0,,,0.0,9.0,0.0,5
+Financial Analyst,Director,Onsite,1,1,69500.0,69500.0,33.0,12.0,0.0,7
+Systems Analyst,Executive,Onsite,1,0,,,8.0,20.0,0.0,8
+Analytics Manager,Mid-Senior level,Remote,1,0,,,1.0,6.0,0.0,2
+Analytics Engineer,Mid-Senior level,Remote,1,0,,,14.0,5.0,0.0,6
+Analytics Engineer,Executive,Onsite,1,1,95500.0,95500.0,35.0,20.0,0.0,6
+User Experience Researcher,Entry level,Onsite,1,0,,,27.0,2.0,0.0,5
+User Experience Researcher,Director,Onsite,1,0,,,25.0,12.0,0.0,5
+Ux Researcher,Executive,Remote,1,0,,,10.0,15.0,0.0,6
+Operations Manager,Mid-Senior level,Remote,1,0,,,6.0,4.0,0.0,3
+Data Scientist,Director,Remote,1,0,,,0.0,8.0,0.0,10
+Operations Analyst,Director,Onsite,1,0,,,22.0,12.0,0.0,6

@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+pg_market_data/
+airflow.db
+logs/
+.env

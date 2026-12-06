@@ -1,0 +1,1072 @@
+job_title,skill_name,skill_vacancies,total_role_vacancies,skill_penetration_pct,skill_median_salary,role_baseline_salary,salary_premium_pct,avg_applicants_with_skill,skill_rank_in_role
+Analytics Engineer,sql,118,135,87.41,126500.0,126500.0,0.0,9.2,1
+Analytics Engineer,snowflake,86,135,63.7,130000.0,126500.0,2.77,8.3,2
+Analytics Engineer,cloud,70,135,51.85,153000.0,126500.0,20.95,9.5,3
+Analytics Engineer,python,60,135,44.44,136000.0,126500.0,7.51,14.0,4
+Analytics Engineer,database,59,135,43.7,99250.0,126500.0,-21.54,2.7,5
+Analytics Engineer,agile,53,135,39.26,119000.0,126500.0,-5.93,2.8,6
+Analytics Engineer,looker,50,135,37.04,139750.0,126500.0,10.47,15.0,7
+Analytics Engineer,devops,42,135,31.11,163500.0,126500.0,29.25,1.4,8
+Analytics Engineer,gitlab,39,135,28.89,,126500.0,,0.5,9
+Analytics Engineer,dataops,39,135,28.89,95500.0,126500.0,-24.51,1.7,9
+Analytics Engineer,tableau,38,135,28.15,153000.0,126500.0,20.95,13.1,11
+Analytics Engineer,etl,37,135,27.41,119000.0,126500.0,-5.93,11.5,12
+Analytics Engineer,aws,34,135,25.19,103000.0,126500.0,-18.58,14.0,13
+Analytics Engineer,redshift,34,135,25.19,126500.0,126500.0,0.0,16.3,13
+Analytics Engineer,airflow,33,135,24.44,153000.0,126500.0,20.95,19.3,15
+Analytics Engineer,bi,32,135,23.7,163500.0,126500.0,29.25,13.6,16
+Analytics Engineer,bigquery,23,135,17.04,128250.0,126500.0,1.38,23.6,17
+Analytics Engineer,programming,21,135,15.56,95500.0,126500.0,-24.51,9.7,18
+Analytics Engineer,r,17,135,12.59,,126500.0,,9.4,19
+Analytics Engineer,spark,16,135,11.85,124500.0,126500.0,-1.58,7.5,20
+Analytics Manager,sql,26,29,89.66,125500.0,125500.0,0.0,5.4,1
+Analytics Manager,tableau,24,29,82.76,125500.0,125500.0,0.0,4.3,2
+Analytics Manager,excel,22,29,75.86,,125500.0,,4.2,3
+Analytics Manager,etl,20,29,68.97,,125500.0,,1.7,4
+Analytics Manager,redshift,20,29,68.97,,125500.0,,1.7,4
+Analytics Manager,twilio,20,29,68.97,,125500.0,,1.7,4
+Analytics Manager,warehousing,20,29,68.97,,125500.0,,1.7,4
+Business Analyst,agile,826,2009,41.11,91500.0,87500.0,4.57,15.3,1
+Business Analyst,excel,542,2009,26.98,78000.0,87500.0,-10.86,18.2,2
+Business Analyst,microsoft,385,2009,19.16,78000.0,87500.0,-10.86,17.2,3
+Business Analyst,sql,368,2009,18.32,94000.0,87500.0,7.43,18.9,4
+Business Analyst,scrum,287,2009,14.29,91500.0,87500.0,4.57,18.1,5
+Business Analyst,cloud,241,2009,12.0,91500.0,87500.0,4.57,15.3,6
+Business Analyst,jira,236,2009,11.75,96250.0,87500.0,10.0,19.6,7
+Business Analyst,powerpoint,223,2009,11.1,78000.0,87500.0,-10.86,18.9,8
+Business Analyst,word,206,2009,10.25,77250.0,87500.0,-11.71,19.3,9
+Business Analyst,visio,191,2009,9.51,92000.0,87500.0,5.14,16.3,10
+Business Analyst,tableau,184,2009,9.16,85000.0,87500.0,-2.86,16.9,11
+Business Analyst,database,133,2009,6.62,91000.0,87500.0,4.0,18.5,12
+Business Analyst,saas,108,2009,5.38,112500.0,87500.0,28.57,18.5,13
+Business Analyst,bi,106,2009,5.28,112500.0,87500.0,28.57,16.0,14
+Business Analyst,go,100,2009,4.98,74000.0,87500.0,-15.43,15.3,15
+Business Analyst,python,96,2009,4.78,76000.0,87500.0,-13.14,13.1,16
+Business Analyst,sap,93,2009,4.63,63500.0,87500.0,-27.43,14.7,17
+Business Analyst,oracle,88,2009,4.38,99000.0,87500.0,13.14,14.5,18
+Business Analyst,r,85,2009,4.23,92000.0,87500.0,5.14,16.5,19
+Business Analyst,powerbi,75,2009,3.73,84000.0,87500.0,-4.0,12.4,20
+Business Analyst,power_bi,73,2009,3.63,68000.0,87500.0,-22.29,18.5,21
+Business Analyst,outlook,70,2009,3.48,78000.0,87500.0,-10.86,25.7,22
+Business Analyst,programming,70,2009,3.48,80000.0,87500.0,-8.57,17.8,22
+Business Analyst,sharepoint,63,2009,3.14,79750.0,87500.0,-8.86,20.0,24
+Business Analyst,ai,62,2009,3.09,97000.0,87500.0,10.86,20.9,25
+Business Analyst,server,53,2009,2.64,106500.0,87500.0,21.71,13.7,26
+Business Analyst,qlik,44,2009,2.19,,87500.0,,10.1,27
+Business Analyst,matlab,40,2009,1.99,,87500.0,,7.2,28
+Business Analyst,coding,39,2009,1.94,94000.0,87500.0,7.43,26.6,29
+Business Analyst,devops,38,2009,1.89,99000.0,87500.0,13.14,17.7,30
+Business Analyst,c,38,2009,1.89,66000.0,87500.0,-24.57,13.7,30
+Business Analyst,aws,37,2009,1.84,61500.0,87500.0,-29.71,22.4,32
+Business Analyst,etl,37,2009,1.84,103500.0,87500.0,18.29,14.5,32
+Business Analyst,azure,37,2009,1.84,97500.0,87500.0,11.43,15.4,32
+Business Analyst,agile/scrum,35,2009,1.74,106500.0,87500.0,21.71,22.0,35
+Business Analyst,machine_learning,31,2009,1.54,98250.0,87500.0,12.29,22.2,36
+Business Analyst,spreadsheet,31,2009,1.54,63500.0,87500.0,-27.43,28.4,36
+Business Analyst,kanban,30,2009,1.49,110500.0,87500.0,26.29,18.3,38
+Business Analyst,warehousing,29,2009,1.44,112500.0,87500.0,28.57,8.1,39
+Business Analyst,java,25,2009,1.24,107500.0,87500.0,22.86,13.8,40
+Business Analyst,javascript,23,2009,1.14,87500.0,87500.0,0.0,10.6,41
+Business Analyst,looker,23,2009,1.14,112500.0,87500.0,28.57,23.5,41
+Business Analyst,git,22,2009,1.1,,87500.0,,16.0,43
+Business Analyst,slack,22,2009,1.1,90000.0,87500.0,2.86,19.6,43
+Business Analyst,macros,19,2009,0.95,80000.0,87500.0,-8.57,41.8,45
+Business Analyst,vba,19,2009,0.95,80000.0,87500.0,-8.57,42.7,45
+Business Analyst,html,18,2009,0.9,115250.0,87500.0,31.71,15.8,47
+Business Analyst,snowflake,17,2009,0.85,97500.0,87500.0,11.43,24.7,48
+Business Analyst,backend,17,2009,0.85,89000.0,87500.0,1.71,17.8,48
+Business Analyst,atlassian,16,2009,0.8,74000.0,87500.0,-15.43,29.6,50
+Business Analyst,xml,15,2009,0.75,87500.0,87500.0,0.0,23.9,51
+Business Consultant,excel,35,39,89.74,,,,1.1,1
+Business Consultant,powerpoint,35,39,89.74,,,,1.1,1
+Business Consultant,word,35,39,89.74,,,,1.1,1
+Business Consultant,java,34,39,87.18,,,,1.1,4
+Business Consultant,microsoft,34,39,87.18,,,,1.1,4
+Business Consultant,php,34,39,87.18,,,,1.1,4
+Business Consultant,css,34,39,87.18,,,,1.1,4
+Business Consultant,database,34,39,87.18,,,,1.1,4
+Business Consultant,html,34,39,87.18,,,,1.1,4
+Business Intelligence Analyst,sql,162,184,88.04,92500.0,89750.0,3.06,24.3,1
+Business Intelligence Analyst,tableau,116,184,63.04,93000.0,89750.0,3.62,25.4,2
+Business Intelligence Analyst,bi,99,184,53.8,97500.0,89750.0,8.64,25.8,3
+Business Intelligence Analyst,excel,91,184,49.46,90250.0,89750.0,0.56,23.9,4
+Business Intelligence Analyst,python,60,184,32.61,97500.0,89750.0,8.64,29.6,5
+Business Intelligence Analyst,etl,56,184,30.43,79000.0,89750.0,-11.98,18.3,6
+Business Intelligence Analyst,microsoft,55,184,29.89,,89750.0,,22.3,7
+Business Intelligence Analyst,database,46,184,25.0,76000.0,89750.0,-15.32,27.5,8
+Business Intelligence Analyst,power_bi,46,184,25.0,98000.0,89750.0,9.19,36.7,8
+Business Intelligence Analyst,looker,44,184,23.91,70000.0,89750.0,-22.01,12.5,10
+Business Intelligence Analyst,server,37,184,20.11,102250.0,89750.0,13.93,24.1,11
+Business Intelligence Analyst,r,33,184,17.93,94000.0,89750.0,4.74,32.7,12
+Business Intelligence Analyst,snowflake,28,184,15.22,69500.0,89750.0,-22.56,8.6,13
+Business Intelligence Analyst,ssis,26,184,14.13,73500.0,89750.0,-18.11,22.7,14
+Business Intelligence Analyst,redshift,26,184,14.13,99250.0,89750.0,10.58,10.3,14
+Business Intelligence Analyst,ssrs,25,184,13.59,,89750.0,,22.2,16
+Business Intelligence Analyst,qlik,23,184,12.5,,89750.0,,7.1,17
+Business Intelligence Analyst,cloud,23,184,12.5,92000.0,89750.0,2.51,34.5,17
+Business Intelligence Analyst,alteryx,23,184,12.5,,89750.0,,22.9,17
+Business Intelligence Analyst,go,23,184,12.5,100500.0,89750.0,11.98,15.5,17
+Business Intelligence Analyst,programming,22,184,11.96,94750.0,89750.0,5.57,23.6,21
+Business Intelligence Analyst,machine_learning,20,184,10.87,97500.0,89750.0,8.64,20.1,22
+Business Intelligence Analyst,c,17,184,9.24,75500.0,89750.0,-15.88,13.1,23
+Business Intelligence Analyst,vba,17,184,9.24,,89750.0,,24.5,23
+Business Intelligence Analyst,powerpoint,16,184,8.7,93000.0,89750.0,3.62,40.6,25
+Business Intelligence Analyst,word,16,184,8.7,93000.0,89750.0,3.62,26.0,25
+Business Intelligence Developer,bi,17,19,89.47,107500.0,115000.0,-6.52,23.5,1
+Business Process Analyst,excel,24,56,42.86,88000.0,87500.0,0.57,10.3,1
+Business Process Analyst,microsoft,16,56,28.57,90750.0,87500.0,3.71,15.8,2
+Business Process Analyst,visio,15,56,26.79,94000.0,87500.0,7.43,11.1,3
+Business System Analyst,agile,34,98,34.69,119000.0,104500.0,13.88,19.5,1
+Business System Analyst,sql,32,98,32.65,104500.0,104500.0,0.0,28.7,2
+Business System Analyst,cloud,19,98,19.39,93000.0,104500.0,-11.0,15.8,3
+Business System Analyst,excel,17,98,17.35,86500.0,104500.0,-17.22,29.0,4
+Business System Analyst,jira,16,98,16.33,107000.0,104500.0,2.39,25.1,5
+Business System Analyst,scrum,16,98,16.33,124000.0,104500.0,18.66,21.1,5
+Compensation Analyst,excel,72,85,84.71,71000.0,77000.0,-7.79,4.2,1
+Compensation Analyst,sap,36,85,42.35,95500.0,77000.0,24.03,1.6,2
+Compensation Analyst,oracle,33,85,38.82,,77000.0,,0.5,3
+Compensation Analyst,microsoft,17,85,20.0,60500.0,77000.0,-21.43,7.8,4
+Compliance Analyst,database,19,49,38.78,,72500.0,,1.7,1
+Compliance Analyst,cloud,18,49,36.73,,72500.0,,1.5,2
+Compliance Analyst,programming,17,49,34.69,,72500.0,,1.2,3
+Compliance Analyst,unix,17,49,34.69,,72500.0,,1.2,3
+Compliance Engineer,cloud,22,23,95.65,,,,0.0,1
+Compliance Engineer,gdpr,22,23,95.65,,,,0.0,1
+Data Analyst,sql,1089,1485,73.33,84000.0,82500.0,1.82,32.2,1
+Data Analyst,python,683,1485,45.99,89000.0,82500.0,7.88,30.8,2
+Data Analyst,tableau,658,1485,44.31,80250.0,82500.0,-2.73,27.8,3
+Data Analyst,excel,555,1485,37.37,74500.0,82500.0,-9.7,30.2,4
+Data Analyst,database,416,1485,28.01,77000.0,82500.0,-6.67,24.5,5
+Data Analyst,r,388,1485,26.13,80000.0,82500.0,-3.03,26.0,6
+Data Analyst,microsoft,319,1485,21.48,72000.0,82500.0,-12.73,30.4,7
+Data Analyst,bi,278,1485,18.72,79000.0,82500.0,-4.24,28.5,8
+Data Analyst,looker,277,1485,18.65,88750.0,82500.0,7.58,30.0,9
+Data Analyst,programming,217,1485,14.61,86000.0,82500.0,4.24,31.9,10
+Data Analyst,etl,198,1485,13.33,85250.0,82500.0,3.33,25.2,11
+Data Analyst,power_bi,186,1485,12.53,77500.0,82500.0,-6.06,35.0,12
+Data Analyst,agile,186,1485,12.53,92000.0,82500.0,11.52,27.2,12
+Data Analyst,cloud,177,1485,11.92,81000.0,82500.0,-1.82,20.9,14
+Data Analyst,oracle,145,1485,9.76,69750.0,82500.0,-15.45,23.8,15
+Data Analyst,snowflake,132,1485,8.89,92500.0,82500.0,12.12,30.0,16
+Data Analyst,saas,128,1485,8.62,77000.0,82500.0,-6.67,27.2,17
+Data Analyst,machine_learning,125,1485,8.42,86500.0,82500.0,4.85,28.5,18
+Data Analyst,sas,122,1485,8.22,77000.0,82500.0,-6.67,21.7,19
+Data Analyst,hadoop,120,1485,8.08,67000.0,82500.0,-18.79,19.2,20
+Data Analyst,word,108,1485,7.27,77000.0,82500.0,-6.67,24.9,21
+Data Analyst,powerpoint,107,1485,7.21,69500.0,82500.0,-15.76,29.6,22
+Data Analyst,aws,96,1485,6.46,89750.0,82500.0,8.79,33.6,23
+Data Analyst,go,89,1485,5.99,77500.0,82500.0,-6.06,26.2,24
+Data Analyst,server,84,1485,5.66,89250.0,82500.0,8.18,34.9,25
+Data Analyst,powerbi,82,1485,5.52,84000.0,82500.0,1.82,36.2,26
+Data Analyst,warehousing,78,1485,5.25,100000.0,82500.0,21.21,27.5,27
+Data Analyst,macros,73,1485,4.92,91750.0,82500.0,11.21,21.7,28
+Data Analyst,coding,68,1485,4.58,92000.0,82500.0,11.52,39.6,29
+Data Analyst,data_lake,65,1485,4.38,70750.0,82500.0,-14.24,28.7,30
+Data Analyst,ai,61,1485,4.11,78750.0,82500.0,-4.55,18.1,31
+Data Analyst,spark,60,1485,4.04,81000.0,82500.0,-1.82,24.1,32
+Data Analyst,ibm,60,1485,4.04,97500.0,82500.0,18.18,31.6,32
+Data Analyst,javascript,58,1485,3.91,84500.0,82500.0,2.42,20.1,34
+Data Analyst,azure,58,1485,3.91,90500.0,82500.0,9.7,26.1,34
+Data Analyst,vba,56,1485,3.77,67000.0,82500.0,-18.79,27.3,36
+Data Analyst,c,55,1485,3.7,83000.0,82500.0,0.61,32.1,37
+Data Analyst,redshift,53,1485,3.57,79000.0,82500.0,-4.24,32.7,38
+Data Analyst,jira,50,1485,3.37,87250.0,82500.0,5.76,25.7,39
+Data Analyst,java,49,1485,3.3,70000.0,82500.0,-15.15,21.4,40
+Data Analyst,git,48,1485,3.23,85500.0,82500.0,3.64,28.2,41
+Data Analyst,spreadsheets,47,1485,3.16,59500.0,82500.0,-27.88,27.4,42
+Data Analyst,postgresql,45,1485,3.03,85000.0,82500.0,3.03,27.8,43
+Data Analyst,bigquery,43,1485,2.9,,82500.0,,17.5,44
+Data Analyst,sap,43,1485,2.9,88000.0,82500.0,6.67,20.4,44
+Data Analyst,outlook,42,1485,2.83,84750.0,82500.0,2.73,27.2,46
+Data Analyst,scala,41,1485,2.76,83750.0,82500.0,1.52,13.6,47
+Data Analyst,airflow,39,1485,2.63,91000.0,82500.0,10.3,37.5,48
+Data Analyst,xml,38,1485,2.56,90500.0,82500.0,9.7,11.0,49
+Data Analyst,nosql,36,1485,2.42,97000.0,82500.0,17.58,13.5,50
+Data Analyst,spss,36,1485,2.42,66000.0,82500.0,-20.0,13.9,50
+Data Analyst,pandas,35,1485,2.36,91000.0,82500.0,10.3,30.9,52
+Data Analyst,mysql,35,1485,2.36,43500.0,82500.0,-47.27,44.0,52
+Data Analyst,qlik,30,1485,2.02,77000.0,82500.0,-6.67,29.8,54
+Data Analyst,ssrs,29,1485,1.95,79750.0,82500.0,-3.33,38.3,55
+Data Analyst,unix,27,1485,1.82,,82500.0,,24.9,56
+Data Analyst,scrum,27,1485,1.82,89500.0,82500.0,8.48,30.5,56
+Data Analyst,golang,27,1485,1.82,,82500.0,,10.4,56
+Data Analyst,gcp,25,1485,1.68,89000.0,82500.0,7.88,25.1,59
+Data Analyst,visio,25,1485,1.68,67000.0,82500.0,-18.79,22.7,59
+Data Analyst,sharepoint,23,1485,1.55,,82500.0,,21.1,61
+Data Analyst,alteryx,23,1485,1.55,73750.0,82500.0,-10.61,39.6,61
+Data Analyst,github,23,1485,1.55,79000.0,82500.0,-4.24,29.7,61
+Data Analyst,microstrategy,21,1485,1.41,76750.0,82500.0,-6.97,28.0,64
+Data Analyst,slack,21,1485,1.41,,82500.0,,13.8,64
+Data Analyst,json,21,1485,1.41,89000.0,82500.0,7.88,28.5,64
+Data Analyst,paas,20,1485,1.35,96500.0,82500.0,16.97,17.3,67
+Data Analyst,seaborn,19,1485,1.28,85500.0,82500.0,3.64,30.4,68
+Data Analyst,scikit-learn,17,1485,1.14,,82500.0,,20.5,69
+Data Analyst,twilio,16,1485,1.08,,82500.0,,4.9,70
+Data Analyst,html,15,1485,1.01,84500.0,82500.0,2.42,21.2,71
+Data Architect,sql,194,215,90.23,131000.0,132000.0,-0.76,2.4,1
+Data Architect,etl,120,215,55.81,132000.0,132000.0,0.0,2.9,2
+Data Architect,cloud,103,215,47.91,132000.0,132000.0,0.0,1.9,3
+Data Architect,data_lake,102,215,47.44,119500.0,132000.0,-9.47,2.6,4
+Data Architect,ibm,89,215,41.4,,132000.0,,2.2,5
+Data Architect,aws,83,215,38.6,157500.0,132000.0,19.32,1.3,6
+Data Architect,python,79,215,36.74,119500.0,132000.0,-9.47,2.0,7
+Data Architect,nosql,75,215,34.88,157500.0,132000.0,19.32,1.3,8
+Data Architect,agile,74,215,34.42,119500.0,132000.0,-9.47,1.4,9
+Data Architect,spark,73,215,33.95,,132000.0,,1.2,10
+Data Architect,bi,73,215,33.95,119500.0,132000.0,-9.47,1.7,10
+Data Architect,devops,71,215,33.02,138500.0,132000.0,4.92,1.1,12
+Data Architect,mongodb,69,215,32.09,157500.0,132000.0,19.32,1.1,13
+Data Architect,programming,68,215,31.63,,132000.0,,1.6,14
+Data Architect,apache,63,215,29.3,,132000.0,,1.0,15
+Data Architect,ci/cd,62,215,28.84,,132000.0,,0.8,16
+Data Architect,jira,62,215,28.84,,132000.0,,0.9,16
+Data Architect,airflow,61,215,28.37,,132000.0,,0.9,18
+Data Architect,git,60,215,27.91,,132000.0,,0.8,19
+Data Architect,database,29,215,13.49,137250.0,132000.0,3.98,6.1,20
+Data Architect,azure,25,215,11.63,117750.0,132000.0,-10.8,5.2,21
+Data Architect,hadoop,21,215,9.77,,132000.0,,2.8,22
+Data Architect,tableau,21,215,9.77,119500.0,132000.0,-9.47,3.7,22
+Data Architect,machine_learning,17,215,7.91,132000.0,132000.0,0.0,5.9,24
+Data Architect,warehousing,15,215,6.98,132000.0,132000.0,0.0,4.0,25
+Data Engineer,aws,2370,3462,68.46,131500.0,126500.0,3.95,4.7,1
+Data Engineer,cloud,2280,3462,65.86,123500.0,126500.0,-2.37,4.8,2
+Data Engineer,python,1823,3462,52.66,127750.0,126500.0,0.99,8.9,3
+Data Engineer,sql,1817,3462,52.48,121000.0,126500.0,-4.35,8.8,4
+Data Engineer,azure,1700,3462,49.1,121000.0,126500.0,-4.35,3.5,5
+Data Engineer,etl,1141,3462,32.96,123500.0,126500.0,-2.37,9.2,6
+Data Engineer,spark,914,3462,26.4,135000.0,126500.0,6.72,9.7,7
+Data Engineer,programming,825,3462,23.83,131000.0,126500.0,3.56,8.4,8
+Data Engineer,database,804,3462,23.22,119250.0,126500.0,-5.73,7.2,9
+Data Engineer,snowflake,680,3462,19.64,136500.0,126500.0,7.91,7.0,10
+Data Engineer,agile,654,3462,18.89,119500.0,126500.0,-5.53,8.5,11
+Data Engineer,redshift,646,3462,18.66,135000.0,126500.0,6.72,7.3,12
+Data Engineer,java,623,3462,18.0,131750.0,126500.0,4.15,9.1,13
+Data Engineer,warehousing,613,3462,17.71,127750.0,126500.0,0.99,6.9,14
+Data Engineer,machine_learning,591,3462,17.07,135000.0,126500.0,6.72,8.3,15
+Data Engineer,airflow,495,3462,14.3,141000.0,126500.0,11.46,7.9,16
+Data Engineer,scala,461,3462,13.32,134750.0,126500.0,6.52,9.6,17
+Data Engineer,postgresql,456,3462,13.17,132500.0,126500.0,4.74,7.0,18
+Data Engineer,hadoop,438,3462,12.65,134500.0,126500.0,6.32,8.7,19
+Data Engineer,nosql,428,3462,12.36,119750.0,126500.0,-5.34,8.0,20
+Data Engineer,gcp,389,3462,11.24,126500.0,126500.0,0.0,8.1,21
+Data Engineer,mysql,363,3462,10.49,104750.0,126500.0,-17.19,4.4,22
+Data Engineer,tableau,362,3462,10.46,105000.0,126500.0,-17.0,9.2,23
+Data Engineer,bi,347,3462,10.02,119000.0,126500.0,-5.93,9.1,24
+Data Engineer,server,347,3462,10.02,107000.0,126500.0,-15.42,7.8,24
+Data Engineer,devops,323,3462,9.33,124500.0,126500.0,-1.58,7.4,26
+Data Engineer,coding,320,3462,9.24,123500.0,126500.0,-2.37,7.8,27
+Data Engineer,microsoft,299,3462,8.64,121500.0,126500.0,-3.95,7.4,28
+Data Engineer,data_lake,298,3462,8.61,118500.0,126500.0,-6.32,7.1,29
+Data Engineer,ci/cd,297,3462,8.58,128500.0,126500.0,1.58,6.7,30
+Data Engineer,docker,274,3462,7.91,126250.0,126500.0,-0.2,7.6,31
+Data Engineer,apache,266,3462,7.68,130000.0,126500.0,2.77,8.4,32
+Data Engineer,git,264,3462,7.63,125500.0,126500.0,-0.79,7.3,33
+Data Engineer,pyspark,246,3462,7.11,125000.0,126500.0,-1.19,9.4,34
+Data Engineer,bigquery,229,3462,6.61,125500.0,126500.0,-0.79,8.0,35
+Data Engineer,oracle,221,3462,6.38,100500.0,126500.0,-20.55,8.9,36
+Data Engineer,looker,208,3462,6.01,116000.0,126500.0,-8.3,6.6,37
+Data Engineer,pandas,207,3462,5.98,138500.0,126500.0,9.49,6.0,38
+Data Engineer,ml,206,3462,5.95,131750.0,126500.0,4.15,7.0,39
+Data Engineer,saas,197,3462,5.69,128500.0,126500.0,1.58,6.8,40
+Data Engineer,data_lakes,187,3462,5.4,118750.0,126500.0,-6.13,5.8,41
+Data Engineer,r,184,3462,5.31,123500.0,126500.0,-2.37,11.8,42
+Data Engineer,c,180,3462,5.2,122000.0,126500.0,-3.56,6.8,43
+Data Engineer,ai,175,3462,5.05,131000.0,126500.0,3.56,8.8,44
+Data Engineer,github,175,3462,5.05,123500.0,126500.0,-2.37,5.8,44
+Data Engineer,power_bi,170,3462,4.91,102500.0,126500.0,-18.97,10.5,46
+Data Engineer,go,159,3462,4.59,139250.0,126500.0,10.08,9.4,47
+Data Engineer,numpy,148,3462,4.27,104750.0,126500.0,-17.19,1.8,48
+Data Engineer,scrum,144,3462,4.16,119000.0,126500.0,-5.93,8.0,49
+Data Engineer,ssis,140,3462,4.04,111250.0,126500.0,-12.06,9.4,50
+Data Engineer,backend,139,3462,4.02,117500.0,126500.0,-7.11,8.6,51
+Data Engineer,no-sql,132,3462,3.81,129000.0,126500.0,1.98,0.9,52
+Data Engineer,javascript,127,3462,3.67,110750.0,126500.0,-12.45,6.9,53
+Data Engineer,linux,125,3462,3.61,141000.0,126500.0,11.46,11.2,54
+Data Engineer,powerbi,110,3462,3.18,120500.0,126500.0,-4.74,10.3,55
+Data Engineer,slack,108,3462,3.12,,126500.0,,1.8,56
+Data Engineer,redis,105,3462,3.03,133250.0,126500.0,5.34,4.2,57
+Data Engineer,json,103,3462,2.98,136500.0,126500.0,7.91,8.4,58
+Data Engineer,mongodb,101,3462,2.92,120000.0,126500.0,-5.14,8.8,59
+Data Engineer,node.js,89,3462,2.57,148500.0,126500.0,17.39,3.1,60
+Data Engineer,ruby,89,3462,2.57,141000.0,126500.0,11.46,8.4,60
+Data Engineer,jira,89,3462,2.57,97500.0,126500.0,-22.92,7.2,60
+Data Engineer,shell,89,3462,2.57,130000.0,126500.0,2.77,10.3,60
+Data Engineer,excel,87,3462,2.51,123750.0,126500.0,-2.17,9.0,64
+Data Engineer,bash,68,3462,1.96,129000.0,126500.0,1.98,11.0,65
+Data Engineer,unix,63,3462,1.82,107000.0,126500.0,-15.42,10.8,66
+Data Engineer,xml,57,3462,1.65,110750.0,126500.0,-12.45,8.6,67
+Data Engineer,rust,52,3462,1.5,87750.0,126500.0,-30.63,4.5,68
+Data Engineer,c++,52,3462,1.5,145250.0,126500.0,14.82,8.2,68
+Data Engineer,mongo,49,3462,1.42,102500.0,126500.0,-18.97,3.5,70
+Data Engineer,pl/sql,47,3462,1.36,112500.0,126500.0,-11.07,12.6,71
+Data Engineer,sap,47,3462,1.36,100500.0,126500.0,-20.55,5.3,71
+Data Engineer,golang,47,3462,1.36,131500.0,126500.0,3.95,9.5,71
+Data Engineer,aurora,45,3462,1.3,123500.0,126500.0,-2.37,7.2,74
+Data Engineer,tensorflow,45,3462,1.3,120000.0,126500.0,-5.14,10.2,74
+Data Engineer,cognos,45,3462,1.3,119000.0,126500.0,-5.93,5.3,74
+Data Engineer,ssas,43,3462,1.24,120000.0,126500.0,-5.14,12.1,77
+Data Engineer,iot,43,3462,1.24,118000.0,126500.0,-6.72,8.0,77
+Data Engineer,word,41,3462,1.18,139500.0,126500.0,10.28,7.1,79
+Data Engineer,ssrs,40,3462,1.16,122250.0,126500.0,-3.36,10.6,80
+Data Engineer,powershell,40,3462,1.16,125750.0,126500.0,-0.59,9.6,80
+Data Engineer,kotlin,38,3462,1.1,153000.0,126500.0,20.95,4.1,82
+Data Engineer,dataops,37,3462,1.07,154500.0,126500.0,22.13,6.4,83
+Data Engineer,cicd,37,3462,1.07,162250.0,126500.0,28.26,5.4,83
+Data Engineer,mlops,35,3462,1.01,126500.0,126500.0,0.0,5.5,85
+Data Engineer,jupyter,35,3462,1.01,135500.0,126500.0,7.11,12.9,85
+Data Engineer,qlik,34,3462,0.98,95000.0,126500.0,-24.9,13.2,87
+Data Engineer,kanban,34,3462,0.98,138000.0,126500.0,9.09,13.2,87
+Data Engineer,html,33,3462,0.95,94500.0,126500.0,-25.3,8.3,89
+Data Engineer,graphql,32,3462,0.92,129000.0,126500.0,1.98,6.3,90
+Data Engineer,agile/scrum,32,3462,0.92,108750.0,126500.0,-14.03,8.9,90
+Data Engineer,css,30,3462,0.87,104000.0,126500.0,-17.79,7.4,92
+Data Engineer,back-end,30,3462,0.87,104000.0,126500.0,-17.79,7.2,92
+Data Engineer,mssql,29,3462,0.84,146500.0,126500.0,15.81,7.2,94
+Data Engineer,ai/ml,26,3462,0.75,106500.0,126500.0,-15.81,8.9,95
+Data Engineer,splunk,26,3462,0.75,136500.0,126500.0,7.91,6.3,95
+Data Engineer,gitlab,24,3462,0.69,106250.0,126500.0,-16.01,17.2,97
+Data Engineer,microstrategy,24,3462,0.69,138500.0,126500.0,9.49,10.8,97
+Data Engineer,sas,24,3462,0.69,123500.0,126500.0,-2.37,14.0,97
+Data Engineer,alteryx,23,3462,0.66,92500.0,126500.0,-26.88,17.0,100
+Data Engineer,dax,22,3462,0.64,116750.0,126500.0,-7.71,18.1,101
+Data Engineer,nlp,21,3462,0.61,109500.0,126500.0,-13.44,9.7,102
+Data Engineer,paas,21,3462,0.61,116000.0,126500.0,-8.3,5.6,102
+Data Engineer,ibm,20,3462,0.58,120000.0,126500.0,-5.14,5.8,104
+Data Engineer,scikit-learn,20,3462,0.58,166000.0,126500.0,31.23,10.5,104
+Data Engineer,keras,19,3462,0.55,166000.0,126500.0,31.23,4.0,106
+Data Engineer,linux/unix,19,3462,0.55,136500.0,126500.0,7.91,4.4,106
+Data Engineer,unix/linux,19,3462,0.55,121500.0,126500.0,-3.95,12.4,106
+Data Engineer,perl,16,3462,0.46,71500.0,126500.0,-43.48,3.9,109
+Data Engineer,bitbucket,16,3462,0.46,136500.0,126500.0,7.91,10.0,109
+Data Engineer,gdpr,16,3462,0.46,,126500.0,,12.3,109
+Data Engineer,powerpoint,15,3462,0.43,123500.0,126500.0,-2.37,5.5,112
+Data Infrastructure Engineer,python,42,58,72.41,,,,1.6,1
+Data Infrastructure Engineer,go,40,58,68.97,,,,1.1,2
+Data Infrastructure Engineer,bash,34,58,58.62,,,,0.7,3
+Data Infrastructure Engineer,linux,34,58,58.62,,,,0.7,3
+Data Infrastructure Engineer,ubuntu,34,58,58.62,,,,0.7,3
+Data Infrastructure Engineer,powershell,31,58,53.45,,,,0.6,6
+Data Infrastructure Engineer,ruby,30,58,51.72,,,,0.1,7
+Data Infrastructure Engineer,spark,18,58,31.03,,,,8.4,8
+Data Science Manager,machine_learning,22,23,95.65,171500.0,171500.0,0.0,6.0,1
+Data Science Manager,python,22,23,95.65,171500.0,171500.0,0.0,6.0,1
+Data Science Manager,sql,17,23,73.91,176000.0,171500.0,2.62,5.4,3
+Data Science Manager,aws,17,23,73.91,171500.0,171500.0,0.0,4.6,3
+Data Science Manager,r,17,23,73.91,173000.0,171500.0,0.87,4.7,3
+Data Scientist,python,1176,1999,58.83,146750.0,146250.0,0.34,23.3,1
+Data Scientist,machine_learning,977,1999,48.87,150000.0,146250.0,2.56,21.9,2
+Data Scientist,sql,867,1999,43.37,139000.0,146250.0,-4.96,23.0,3
+Data Scientist,r,683,1999,34.17,152000.0,146250.0,3.93,23.1,4
+Data Scientist,programming,408,1999,20.41,135000.0,146250.0,-7.69,22.7,5
+Data Scientist,cloud,379,1999,18.96,156500.0,146250.0,7.01,19.6,6
+Data Scientist,spark,326,1999,16.31,148000.0,146250.0,1.2,20.3,7
+Data Scientist,ml,325,1999,16.26,143500.0,146250.0,-1.88,22.6,8
+Data Scientist,aws,308,1999,15.41,150000.0,146250.0,2.56,20.1,9
+Data Scientist,tableau,274,1999,13.71,141000.0,146250.0,-3.59,20.8,10
+Data Scientist,ai,269,1999,13.46,161000.0,146250.0,10.09,19.8,11
+Data Scientist,nlp,212,1999,10.61,146500.0,146250.0,0.17,25.2,12
+Data Scientist,tensorflow,192,1999,9.6,150750.0,146250.0,3.08,25.6,13
+Data Scientist,database,175,1999,8.75,106500.0,146250.0,-27.18,18.0,14
+Data Scientist,hadoop,173,1999,8.65,147250.0,146250.0,0.68,18.1,15
+Data Scientist,pandas,144,1999,7.2,150750.0,146250.0,3.08,22.6,16
+Data Scientist,azure,136,1999,6.8,133500.0,146250.0,-8.72,17.5,17
+Data Scientist,pytorch,131,1999,6.55,143500.0,146250.0,-1.88,22.7,18
+Data Scientist,scikit-learn,128,1999,6.4,128500.0,146250.0,-12.14,19.6,19
+Data Scientist,sas,120,1999,6.0,121500.0,146250.0,-16.92,17.7,20
+Data Scientist,numpy,113,1999,5.65,130250.0,146250.0,-10.94,23.4,21
+Data Scientist,git,112,1999,5.6,114000.0,146250.0,-22.05,21.6,22
+Data Scientist,etl,101,1999,5.05,116750.0,146250.0,-20.17,17.2,23
+Data Scientist,agile,100,1999,5.0,129000.0,146250.0,-11.79,24.2,24
+Data Scientist,java,98,1999,4.9,112500.0,146250.0,-23.08,20.2,25
+Data Scientist,go,94,1999,4.7,137500.0,146250.0,-5.98,24.9,26
+Data Scientist,coding,93,1999,4.65,149250.0,146250.0,2.05,21.3,27
+Data Scientist,scala,92,1999,4.6,154500.0,146250.0,5.64,18.3,28
+Data Scientist,snowflake,83,1999,4.15,139000.0,146250.0,-4.96,21.9,29
+Data Scientist,keras,82,1999,4.1,158250.0,146250.0,8.21,21.3,30
+Data Scientist,excel,82,1999,4.1,108000.0,146250.0,-26.15,26.2,30
+Data Scientist,saas,79,1999,3.95,151500.0,146250.0,3.59,25.1,32
+Data Scientist,redshift,77,1999,3.85,,146250.0,,12.0,33
+Data Scientist,jupyter,71,1999,3.55,86500.0,146250.0,-40.85,20.8,34
+Data Scientist,c,71,1999,3.55,94500.0,146250.0,-35.38,19.9,34
+Data Scientist,microsoft,70,1999,3.5,116750.0,146250.0,-20.17,24.2,36
+Data Scientist,docker,66,1999,3.3,143000.0,146250.0,-2.22,15.9,37
+Data Scientist,matlab,65,1999,3.25,200000.0,146250.0,36.75,30.6,38
+Data Scientist,looker,64,1999,3.2,149500.0,146250.0,2.22,25.5,39
+Data Scientist,linux,60,1999,3.0,100250.0,146250.0,-31.45,23.3,40
+Data Scientist,power_bi,60,1999,3.0,147750.0,146250.0,1.03,23.6,40
+Data Scientist,gcp,58,1999,2.9,125500.0,146250.0,-14.19,20.4,42
+Data Scientist,ai/ml,57,1999,2.85,151500.0,146250.0,3.59,26.7,43
+Data Scientist,airflow,56,1999,2.8,143000.0,146250.0,-2.22,18.5,44
+Data Scientist,bi,54,1999,2.7,136750.0,146250.0,-6.5,27.5,45
+Data Scientist,c++,51,1999,2.55,170500.0,146250.0,16.58,19.4,46
+Data Scientist,pyspark,45,1999,2.25,146000.0,146250.0,-0.17,29.1,47
+Data Scientist,powerbi,42,1999,2.1,109500.0,146250.0,-25.13,16.1,48
+Data Scientist,mysql,41,1999,2.05,,146250.0,,14.9,49
+Data Scientist,spss,40,1999,2.0,,146250.0,,11.8,50
+Data Scientist,github,40,1999,2.0,131500.0,146250.0,-10.09,12.9,50
+Data Scientist,devops,38,1999,1.9,109500.0,146250.0,-25.13,15.9,52
+Data Scientist,matplotlib,37,1999,1.85,,146250.0,,21.2,53
+Data Scientist,postgresql,35,1999,1.75,137500.0,146250.0,-5.98,20.0,54
+Data Scientist,bigquery,34,1999,1.7,147750.0,146250.0,1.03,12.4,55
+Data Scientist,nosql,33,1999,1.65,,146250.0,,28.6,56
+Data Scientist,ci/cd,33,1999,1.65,137500.0,146250.0,-5.98,10.9,56
+Data Scientist,apache,32,1999,1.6,151250.0,146250.0,3.42,18.7,58
+Data Scientist,data_lake,32,1999,1.6,,146250.0,,31.8,58
+Data Scientist,powerpoint,31,1999,1.55,108000.0,146250.0,-26.15,23.3,60
+Data Scientist,oracle,30,1999,1.5,151500.0,146250.0,3.59,14.9,61
+Data Scientist,plotly,29,1999,1.45,,146250.0,,9.3,62
+Data Scientist,word,27,1999,1.35,102500.0,146250.0,-29.91,27.1,63
+Data Scientist,javascript,27,1999,1.35,,146250.0,,17.1,63
+Data Scientist,server,24,1999,1.2,120500.0,146250.0,-17.61,16.4,65
+Data Scientist,mlops,24,1999,1.2,190000.0,146250.0,29.91,24.0,65
+Data Scientist,iot,23,1999,1.15,104250.0,146250.0,-28.72,13.8,67
+Data Scientist,nltk,23,1999,1.15,158750.0,146250.0,8.55,24.2,67
+Data Scientist,codebase,20,1999,1.0,150000.0,146250.0,2.56,23.6,69
+Data Scientist,warehousing,20,1999,1.0,,146250.0,,20.4,69
+Data Scientist,shell,19,1999,0.95,119250.0,146250.0,-18.46,19.3,71
+Data Scientist,ios,19,1999,0.95,,146250.0,,29.2,71
+Data Scientist,scrum,18,1999,0.9,,146250.0,,22.8,73
+Data Scientist,bash,16,1999,0.8,,146250.0,,18.3,74
+Data Scientist,sap,16,1999,0.8,122000.0,146250.0,-16.58,12.1,74
+Data Scientist,unix,15,1999,0.75,208500.0,146250.0,42.56,9.8,76
+Data Scientist,datarobot,15,1999,0.75,,146250.0,,6.7,76
+Data Warehouse Engineer,sql,29,36,80.56,125000.0,125000.0,0.0,11.6,1
+Data Warehouse Engineer,etl,26,36,72.22,119750.0,125000.0,-4.2,8.4,2
+Data Warehouse Engineer,warehousing,23,36,63.89,119750.0,125000.0,-4.2,6.7,3
+Data Warehouse Engineer,cloud,23,36,63.89,114500.0,125000.0,-8.4,11.7,3
+Data Warehouse Engineer,snowflake,22,36,61.11,157750.0,125000.0,26.2,13.6,5
+Data Warehouse Engineer,python,19,36,52.78,139500.0,125000.0,11.6,9.5,6
+Data Warehouse Engineer,server,19,36,52.78,119750.0,125000.0,-4.2,8.2,6
+Data Warehouse Engineer,azure,16,36,44.44,119750.0,125000.0,-4.2,9.8,8
+Data Warehouse Engineer,redshift,15,36,41.67,,125000.0,,6.7,9
+Data Warehouse Engineer,database,15,36,41.67,119750.0,125000.0,-4.2,4.9,9
+Database Engineer,database,54,56,96.43,136000.0,136000.0,0.0,5.4,1
+Database Engineer,sql,36,56,64.29,133000.0,136000.0,-2.21,6.5,2
+Database Engineer,cloud,30,56,53.57,132000.0,136000.0,-2.94,5.0,3
+Database Engineer,aws,24,56,42.86,133000.0,136000.0,-2.21,5.7,4
+Database Engineer,python,23,56,41.07,136000.0,136000.0,0.0,4.8,5
+Database Engineer,server,19,56,33.93,130500.0,136000.0,-4.04,5.6,6
+Database Engineer,mysql,17,56,30.36,151500.0,136000.0,11.4,5.5,7
+Database Engineer,etl,15,56,26.79,134500.0,136000.0,-1.1,5.3,8
+Database Engineer,agile,15,56,26.79,136000.0,136000.0,0.0,7.2,8
+Developer,sql,346,1502,23.04,103500.0,120000.0,-13.75,6.4,1
+Developer,server,262,1502,17.44,118000.0,120000.0,-1.67,5.0,2
+Developer,programming,247,1502,16.44,120750.0,120000.0,0.63,4.6,3
+Developer,cloud,244,1502,16.25,96500.0,120000.0,-19.58,5.5,4
+Developer,agile,241,1502,16.05,123750.0,120000.0,3.13,5.2,5
+Developer,database,209,1502,13.91,109000.0,120000.0,-9.17,7.4,6
+Developer,microsoft,196,1502,13.05,109000.0,120000.0,-9.17,3.4,7
+Developer,c,188,1502,12.52,99500.0,120000.0,-17.08,6.0,8
+Developer,javascript,178,1502,11.85,110500.0,120000.0,-7.92,6.1,9
+Developer,java,176,1502,11.72,110500.0,120000.0,-7.92,5.2,10
+Developer,aws,175,1502,11.65,121000.0,120000.0,0.83,4.9,11
+Developer,oracle,170,1502,11.32,123250.0,120000.0,2.71,3.3,12
+Developer,xml,160,1502,10.65,117000.0,120000.0,-2.5,3.0,13
+Developer,devops,131,1502,8.72,108750.0,120000.0,-9.38,3.6,14
+Developer,ibm,125,1502,8.32,150250.0,120000.0,25.21,1.5,15
+Developer,python,122,1502,8.12,127500.0,120000.0,6.25,7.8,16
+Developer,azure,117,1502,7.79,122000.0,120000.0,1.67,5.9,17
+Developer,iot,115,1502,7.66,,120000.0,,0.7,18
+Developer,jse/jee,110,1502,7.32,,120000.0,,0.7,19
+Developer,css,106,1502,7.06,117250.0,120000.0,-2.29,5.5,20
+Developer,coding,103,1502,6.86,110500.0,120000.0,-7.92,6.8,21
+Developer,html,101,1502,6.72,117250.0,120000.0,-2.29,5.8,22
+Developer,backend,95,1502,6.32,139500.0,120000.0,16.25,3.5,23
+Developer,back-end,79,1502,5.26,117250.0,120000.0,-2.29,3.5,24
+Developer,etl,78,1502,5.19,122000.0,120000.0,1.67,10.5,25
+Developer,ci/cd,70,1502,4.66,128000.0,120000.0,6.67,3.8,26
+Developer,json,70,1502,4.66,125250.0,120000.0,4.38,6.3,26
+Developer,agile/scrum,66,1502,4.39,,120000.0,,0.8,28
+Developer,c++,63,1502,4.19,128000.0,120000.0,6.67,7.5,29
+Developer,linux,63,1502,4.19,133500.0,120000.0,11.25,7.0,29
+Developer,git,60,1502,3.99,96500.0,120000.0,-19.58,6.4,31
+Developer,scrum,59,1502,3.93,139500.0,120000.0,16.25,4.5,32
+Developer,node.js,58,1502,3.86,,120000.0,,3.5,33
+Developer,gcp,53,1502,3.53,,120000.0,,0.9,34
+Developer,excel,51,1502,3.4,116250.0,120000.0,-3.13,6.5,35
+Developer,spark,45,1502,3.0,124500.0,120000.0,3.75,11.0,36
+Developer,bi,42,1502,2.8,113500.0,120000.0,-5.42,13.6,37
+Developer,unix,41,1502,2.73,133500.0,120000.0,11.25,3.0,38
+Developer,shell,40,1502,2.66,121000.0,120000.0,0.83,7.4,39
+Developer,go,38,1502,2.53,91500.0,120000.0,-23.75,7.0,40
+Developer,jquery,36,1502,2.4,102000.0,120000.0,-15.0,9.8,41
+Developer,ssis,34,1502,2.26,106250.0,120000.0,-11.46,8.6,42
+Developer,machine_learning,33,1502,2.2,132250.0,120000.0,10.21,11.9,43
+Developer,mongodb,33,1502,2.2,151000.0,120000.0,25.83,6.0,43
+Developer,docker,32,1502,2.13,66500.0,120000.0,-44.58,5.3,45
+Developer,tableau,31,1502,2.06,122000.0,120000.0,1.67,21.9,46
+Developer,jira,30,1502,2.0,128750.0,120000.0,7.29,7.3,47
+Developer,ios,30,1502,2.0,,120000.0,,2.2,47
+Developer,asp.net,29,1502,1.93,102000.0,120000.0,-15.0,7.4,49
+Developer,hadoop,29,1502,1.93,127000.0,120000.0,5.83,7.2,49
+Developer,power_bi,28,1502,1.86,106250.0,120000.0,-11.46,16.4,51
+Developer,postgresql,28,1502,1.86,133500.0,120000.0,11.25,6.1,51
+Developer,kotlin,27,1502,1.8,62000.0,120000.0,-48.33,2.8,53
+Developer,kanban,26,1502,1.73,94500.0,120000.0,-21.25,2.8,54
+Developer,saas,26,1502,1.73,130000.0,120000.0,8.33,7.2,54
+Developer,warehousing,25,1502,1.66,124500.0,120000.0,3.75,16.4,56
+Developer,nosql,25,1502,1.66,138000.0,120000.0,15.0,7.0,56
+Developer,ai,22,1502,1.46,122750.0,120000.0,2.29,10.4,58
+Developer,ajax,22,1502,1.46,106250.0,120000.0,-11.46,7.8,58
+Developer,pl/sql,22,1502,1.46,117750.0,120000.0,-1.88,6.9,58
+Developer,snowflake,21,1502,1.4,127000.0,120000.0,5.83,11.4,61
+Developer,scala,20,1502,1.33,55750.0,120000.0,-53.54,5.8,62
+Developer,ssrs,19,1502,1.26,,120000.0,,9.8,63
+Developer,powershell,19,1502,1.26,,120000.0,,5.9,63
+Developer,apache,19,1502,1.26,,120000.0,,6.9,63
+Developer,mysql,18,1502,1.2,118000.0,120000.0,-1.67,14.7,66
+Developer,c/c++,18,1502,1.2,,120000.0,,3.9,66
+Developer,fullstack,17,1502,1.13,136500.0,120000.0,13.75,3.8,68
+Developer,swift,16,1502,1.07,55750.0,120000.0,-53.54,4.3,69
+Developer,macros,16,1502,1.07,100750.0,120000.0,-16.04,2.3,69
+Developer,perl,15,1502,1.0,55750.0,120000.0,-53.54,9.7,71
+Developer,golang,15,1502,1.0,,120000.0,,2.8,71
+Developer,bitbucket,15,1502,1.0,,120000.0,,6.7,71
+Developer,html5,15,1502,1.0,106250.0,120000.0,-11.46,12.8,71
+Developer,php,15,1502,1.0,55750.0,120000.0,-53.54,8.3,71
+Devops Engineer,devops,41,43,95.35,112250.0,112250.0,0.0,11.5,1
+Devops Engineer,cloud,36,43,83.72,112250.0,112250.0,0.0,9.6,2
+Devops Engineer,aws,36,43,83.72,112250.0,112250.0,0.0,11.5,2
+Devops Engineer,python,33,43,76.74,112250.0,112250.0,0.0,9.5,4
+Devops Engineer,sql,17,43,39.53,126000.0,112250.0,12.25,6.5,5
+Devops Engineer,ci/cd,17,43,39.53,98500.0,112250.0,-12.25,12.1,5
+Devops Engineer,gcp,15,43,34.88,126000.0,112250.0,12.25,14.1,7
+Digital Analyst,tableau,38,50,76.0,64000.0,90500.0,-29.28,9.0,1
+Digital Analyst,excel,29,50,58.0,,90500.0,,6.2,2
+Digital Analyst,microsoft,26,50,52.0,,90500.0,,6.4,3
+Financial Analyst,excel,181,237,76.37,79000.0,76500.0,3.27,19.1,1
+Financial Analyst,powerpoint,75,237,31.65,80000.0,76500.0,4.58,13.3,2
+Financial Analyst,microsoft,65,237,27.43,76500.0,76500.0,0.0,23.0,3
+Financial Analyst,saas,42,237,17.72,,76500.0,,21.6,4
+Financial Analyst,tableau,42,237,17.72,91750.0,76500.0,19.93,19.1,4
+Financial Analyst,word,36,237,15.19,83500.0,76500.0,9.15,14.2,6
+Financial Analyst,sql,34,237,14.35,80750.0,76500.0,5.56,19.5,7
+Financial Analyst,sap,28,237,11.81,,76500.0,,6.4,8
+Financial Analyst,powerbi,25,237,10.55,73500.0,76500.0,-3.92,14.7,9
+Financial Analyst,go,24,237,10.13,61500.0,76500.0,-19.61,18.8,10
+Financial Analyst,oracle,22,237,9.28,99500.0,76500.0,30.07,16.5,11
+Financial Analyst,agile,20,237,8.44,81500.0,76500.0,6.54,7.0,12
+Financial Analyst,outlook,18,237,7.59,80000.0,76500.0,4.58,12.3,13
+Financial Analyst,cloud,18,237,7.59,,76500.0,,12.6,13
+Financial Analyst,gdpr,15,237,6.33,,76500.0,,0.3,15
+Financial Planning Analyst,microsoft,35,38,92.11,91250.0,91250.0,0.0,4.5,1
+Financial Planning Analyst,excel,34,38,89.47,78500.0,91250.0,-13.97,3.5,2
+Financial Planning Analyst,sql,33,38,86.84,,91250.0,,2.4,3
+Financial Planning Analyst,tableau,32,38,84.21,,91250.0,,2.3,4
+Full Stack Engineer,javascript,20,34,58.82,122750.0,111500.0,10.09,9.8,1
+Full Stack Engineer,aws,18,34,52.94,94500.0,111500.0,-15.25,7.3,2
+Full Stack Engineer,cloud,16,34,47.06,94500.0,111500.0,-15.25,9.8,3
+Full Stack Engineer,python,16,34,47.06,96750.0,111500.0,-13.23,11.3,3
+Full Stack Engineer,programming,15,34,44.12,96750.0,111500.0,-13.23,8.9,5
+Machine Learning Engineer,machine_learning,277,283,97.88,162000.0,162000.0,0.0,17.0,1
+Machine Learning Engineer,python,227,283,80.21,163250.0,162000.0,0.77,17.3,2
+Machine Learning Engineer,ml,148,283,52.3,158250.0,162000.0,-2.31,16.7,3
+Machine Learning Engineer,aws,126,283,44.52,166000.0,162000.0,2.47,14.7,4
+Machine Learning Engineer,cloud,106,283,37.46,135000.0,162000.0,-16.67,14.6,5
+Machine Learning Engineer,tensorflow,103,283,36.4,160000.0,162000.0,-1.23,18.8,6
+Machine Learning Engineer,pytorch,81,283,28.62,160000.0,162000.0,-1.23,19.2,7
+Machine Learning Engineer,spark,80,283,28.27,163250.0,162000.0,0.77,12.7,8
+Machine Learning Engineer,ai,80,283,28.27,162750.0,162000.0,0.46,22.0,8
+Machine Learning Engineer,java,68,283,24.03,162000.0,162000.0,0.0,14.3,10
+Machine Learning Engineer,programming,67,283,23.67,134000.0,162000.0,-17.28,19.0,11
+Machine Learning Engineer,nlp,64,283,22.61,164500.0,162000.0,1.54,17.1,12
+Machine Learning Engineer,sql,61,283,21.55,171000.0,162000.0,5.56,19.2,13
+Machine Learning Engineer,r,55,283,19.43,150000.0,162000.0,-7.41,10.8,14
+Machine Learning Engineer,agile,42,283,14.84,125000.0,162000.0,-22.84,10.5,15
+Machine Learning Engineer,keras,38,283,13.43,150000.0,162000.0,-7.41,17.4,16
+Machine Learning Engineer,coding,37,283,13.07,164500.0,162000.0,1.54,16.5,17
+Machine Learning Engineer,gcp,37,283,13.07,152000.0,162000.0,-6.17,22.8,17
+Machine Learning Engineer,scala,35,283,12.37,160000.0,162000.0,-1.23,17.6,19
+Machine Learning Engineer,hadoop,34,283,12.01,161500.0,162000.0,-0.31,15.7,20
+Machine Learning Engineer,airflow,33,283,11.66,188750.0,162000.0,16.51,12.9,21
+Machine Learning Engineer,pandas,30,283,10.6,148000.0,162000.0,-8.64,17.9,22
+Machine Learning Engineer,docker,29,283,10.25,160000.0,162000.0,-1.23,11.9,23
+Machine Learning Engineer,ai/ml,28,283,9.89,165500.0,162000.0,2.16,4.9,24
+Machine Learning Engineer,azure,28,283,9.89,143500.0,162000.0,-11.42,16.9,24
+Machine Learning Engineer,scikit-learn,26,283,9.19,133500.0,162000.0,-17.59,9.4,26
+Machine Learning Engineer,numpy,26,283,9.19,136500.0,162000.0,-15.74,20.9,26
+Machine Learning Engineer,devops,25,283,8.83,205000.0,162000.0,26.54,10.3,28
+Machine Learning Engineer,mlops,24,283,8.48,131750.0,162000.0,-18.67,17.0,29
+Machine Learning Engineer,git,23,283,8.13,,162000.0,,18.3,30
+Machine Learning Engineer,snowflake,22,283,7.77,155500.0,162000.0,-4.01,16.6,31
+Machine Learning Engineer,postgresql,20,283,7.07,165500.0,162000.0,2.16,13.6,32
+Machine Learning Engineer,kotlin,20,283,7.07,137500.0,162000.0,-15.12,9.1,32
+Machine Learning Engineer,c++,19,283,6.71,166500.0,162000.0,2.78,14.5,34
+Machine Learning Engineer,go,19,283,6.71,279500.0,162000.0,72.53,14.4,34
+Machine Learning Engineer,apache,18,283,6.36,123500.0,162000.0,-23.77,15.1,36
+Machine Learning Engineer,backend,18,283,6.36,,162000.0,,16.3,36
+Machine Learning Engineer,ci/cd,17,283,6.01,125000.0,162000.0,-22.84,14.8,38
+Marketing Analyst,tableau,89,126,70.63,82000.0,82000.0,0.0,5.7,1
+Marketing Analyst,sql,82,126,65.08,89750.0,82000.0,9.45,5.5,2
+Marketing Analyst,excel,68,126,53.97,70250.0,82000.0,-14.33,7.5,3
+Marketing Analyst,microsoft,46,126,36.51,87750.0,82000.0,7.01,8.0,4
+Marketing Analyst,python,45,126,35.71,79250.0,82000.0,-3.35,5.0,5
+Marketing Analyst,r,32,126,25.4,100500.0,82000.0,22.56,4.2,6
+Marketing Analyst,looker,32,126,25.4,115750.0,82000.0,41.16,6.2,6
+Marketing Analyst,bi,30,126,23.81,88250.0,82000.0,7.62,4.8,8
+Marketing Analyst,powerpoint,26,126,20.63,88000.0,82000.0,7.32,3.7,9
+Marketing Analyst,spark,24,126,19.05,66500.0,82000.0,-18.9,1.3,10
+Marketing Analyst,power_bi,24,126,19.05,97500.0,82000.0,18.9,3.8,10
+Marketing Analyst,programming,21,126,16.67,89750.0,82000.0,9.45,3.4,12
+Marketing Analyst,sas,21,126,16.67,77500.0,82000.0,-5.49,4.6,12
+Marketing Analyst,warehousing,17,126,13.49,77500.0,82000.0,-5.49,4.1,14
+Marketing Analyst,alteryx,16,126,12.7,88000.0,82000.0,7.32,3.6,15
+Marketing Analyst,powerbi,16,126,12.7,66500.0,82000.0,-18.9,5.6,15
+Marketing Analyst,cognos,15,126,11.9,88000.0,82000.0,7.32,1.7,17
+Marketing Analyst,azure,15,126,11.9,88000.0,82000.0,7.32,1.7,17
+Network Analyst,go,22,25,88.0,,,,1.4,1
+Operations Analyst,excel,123,234,52.56,68250.0,65000.0,5.0,17.2,1
+Operations Analyst,saas,121,234,51.71,82500.0,65000.0,26.92,7.1,2
+Operations Analyst,sql,91,234,38.89,63000.0,65000.0,-3.08,13.9,3
+Operations Analyst,tableau,71,234,30.34,53500.0,65000.0,-17.69,13.4,4
+Operations Analyst,microsoft,59,234,25.21,70500.0,65000.0,8.46,18.5,5
+Operations Analyst,slack,43,234,18.38,,65000.0,,2.0,6
+Operations Analyst,looker,41,234,17.52,62250.0,65000.0,-4.23,17.3,7
+Operations Analyst,jira,36,234,15.38,,65000.0,,2.7,8
+Operations Analyst,bi,36,234,15.38,,65000.0,,26.6,8
+Operations Analyst,cloud,36,234,15.38,,65000.0,,17.1,8
+Operations Analyst,python,35,234,14.96,66750.0,65000.0,2.69,9.8,11
+Operations Analyst,go,33,234,14.1,,65000.0,,5.9,12
+Operations Analyst,word,30,234,12.82,59000.0,65000.0,-9.23,19.2,13
+Operations Analyst,gitlab,29,234,12.39,82500.0,65000.0,26.92,1.3,14
+Operations Analyst,powerpoint,29,234,12.39,55000.0,65000.0,-15.38,15.9,14
+Operations Analyst,devops,29,234,12.39,82500.0,65000.0,26.92,1.3,14
+Operations Analyst,redshift,24,234,10.26,70500.0,65000.0,8.46,21.9,17
+Operations Analyst,agile,24,234,10.26,,65000.0,,3.0,17
+Operations Analyst,azure,23,234,9.83,,65000.0,,21.2,19
+Operations Analyst,aws,23,234,9.83,,65000.0,,21.2,19
+Operations Analyst,r,22,234,9.4,,65000.0,,5.9,21
+Operations Analyst,twilio,21,234,8.97,,65000.0,,2.3,22
+Operations Analyst,alteryx,19,234,8.12,,65000.0,,3.4,23
+Operations Analyst,powerbi,19,234,8.12,63000.0,65000.0,-3.08,10.3,23
+Operations Analyst,ai,18,234,7.69,,65000.0,,5.1,25
+Pricing Analyst,excel,36,39,92.31,82000.0,82000.0,0.0,3.7,1
+Pricing Analyst,microsoft,23,39,58.97,80500.0,82000.0,-1.83,1.4,2
+Product Analyst,sql,91,126,72.22,81500.0,82000.0,-0.61,13.0,1
+Product Analyst,agile,53,126,42.06,81750.0,82000.0,-0.3,2.8,2
+Product Analyst,bi,48,126,38.1,80500.0,82000.0,-1.83,5.5,3
+Product Analyst,python,45,126,35.71,145500.0,82000.0,77.44,22.1,4
+Product Analyst,tableau,34,126,26.98,145500.0,82000.0,77.44,19.4,5
+Product Analyst,devops,32,126,25.4,80500.0,82000.0,-1.83,0.4,6
+Product Analyst,gitlab,31,126,24.6,80500.0,82000.0,-1.83,0.4,7
+Product Analyst,ruby,31,126,24.6,80500.0,82000.0,-1.83,0.4,7
+Product Analyst,r,30,126,23.81,145500.0,82000.0,77.44,13.9,9
+Product Analyst,looker,27,126,21.43,,82000.0,,21.9,10
+Product Analyst,excel,23,126,18.25,,82000.0,,16.8,11
+Product Analyst,programming,15,126,11.9,,82000.0,,12.7,12
+Product Manager,agile,160,481,33.26,142500.0,134500.0,5.95,10.1,1
+Product Manager,cloud,101,481,21.0,167500.0,134500.0,24.54,3.4,2
+Product Manager,saas,91,481,18.92,127500.0,134500.0,-5.2,9.4,3
+Product Manager,machine_learning,71,481,14.76,157500.0,134500.0,17.1,4.5,4
+Product Manager,sql,70,481,14.55,116500.0,134500.0,-13.38,7.3,5
+Product Manager,tableau,56,481,11.64,106000.0,134500.0,-21.19,3.1,6
+Product Manager,gdpr,51,481,10.6,157000.0,134500.0,16.73,0.4,7
+Product Manager,microsoft,47,481,9.77,113000.0,134500.0,-15.99,4.1,8
+Product Manager,azure,44,481,9.15,146500.0,134500.0,8.92,2.1,9
+Product Manager,aws,41,481,8.52,187000.0,134500.0,39.03,3.0,10
+Product Manager,jira,40,481,8.32,152250.0,134500.0,13.2,7.7,11
+Product Manager,scrum,39,481,8.11,127000.0,134500.0,-5.58,10.0,12
+Product Manager,go,38,481,7.9,132500.0,134500.0,-1.49,10.6,13
+Product Manager,ml,36,481,7.48,,134500.0,,2.6,14
+Product Manager,excel,35,481,7.28,142500.0,134500.0,5.95,12.4,15
+Product Manager,devops,35,481,7.28,106000.0,134500.0,-21.19,1.1,15
+Product Manager,database,31,481,6.44,113000.0,134500.0,-15.99,8.5,17
+Product Manager,oracle,24,481,4.99,,134500.0,,4.4,18
+Product Manager,ai,22,481,4.57,,134500.0,,9.7,19
+Product Manager,c,21,481,4.37,,134500.0,,8.2,20
+Product Manager,r,21,481,4.37,206000.0,134500.0,53.16,6.9,20
+Product Manager,programming,16,481,3.33,152000.0,134500.0,13.01,8.9,22
+Product Manager,agile/scrum,16,481,3.33,126750.0,134500.0,-5.76,14.3,22
+Product Manager,iaas,15,481,3.12,187000.0,134500.0,39.03,2.7,24
+Product Manager,word,15,481,3.12,155000.0,134500.0,15.24,16.0,24
+Product Owner,agile,88,100,88.0,88250.0,92500.0,-4.59,8.5,1
+Product Owner,ios,36,100,36.0,105500.0,92500.0,14.05,1.8,2
+Product Owner,scrum,29,100,29.0,92500.0,92500.0,0.0,13.4,3
+Quality Assurance Analyst,agile,63,101,62.38,72000.0,72000.0,0.0,23.6,1
+Quality Assurance Analyst,cloud,36,101,35.64,98500.0,72000.0,36.81,24.5,2
+Quality Assurance Analyst,sql,35,101,34.65,83000.0,72000.0,15.28,33.7,3
+Quality Assurance Analyst,database,32,101,31.68,74750.0,72000.0,3.82,26.0,4
+Quality Assurance Analyst,jira,31,101,30.69,77500.0,72000.0,7.64,41.1,5
+Quality Assurance Analyst,azure,29,101,28.71,74500.0,72000.0,3.47,24.4,6
+Quality Assurance Analyst,aws,22,101,21.78,83000.0,72000.0,15.28,22.1,7
+Quality Assurance Analyst,go,21,101,20.79,,72000.0,,16.9,8
+Quality Assurance Analyst,oracle,20,101,19.8,,72000.0,,18.8,9
+Quality Assurance Analyst,microsoft,17,101,16.83,71500.0,72000.0,-0.69,33.6,10
+Quality Assurance Analyst,linux,17,101,16.83,,72000.0,,15.5,10
+Quality Assurance Analyst,programming,16,101,15.84,,72000.0,,33.3,12
+Quality Assurance Analyst,scrum,16,101,15.84,75500.0,72000.0,4.86,36.9,12
+Quality Assurance Analyst,shell,16,101,15.84,,72000.0,,11.8,12
+Quality Assurance Analyst,server,15,101,14.85,75500.0,72000.0,4.86,36.5,15
+Quality Assurance Analyst,selenium,15,101,14.85,,72000.0,,46.7,15
+Quality Engineer,sql,49,74,66.22,,89500.0,,4.2,1
+Quality Engineer,slack,23,74,31.08,,89500.0,,2.9,2
+Quality Engineer,programming,19,74,25.68,,89500.0,,7.1,3
+Quality Engineer,agile,19,74,25.68,89500.0,89500.0,0.0,7.1,3
+Quality Engineer,bi,19,74,25.68,,89500.0,,1.7,3
+Quality Engineer,warehousing,18,74,24.32,,89500.0,,1.6,6
+Quality Engineer,python,18,74,24.32,,89500.0,,6.2,6
+Quality Engineer,snowflake,18,74,24.32,,89500.0,,1.6,6
+Research Analyst,excel,27,60,45.0,49000.0,93750.0,-47.73,12.1,1
+Research Analyst,programming,21,60,35.0,,93750.0,,10.1,2
+Research Analyst,microsoft,16,60,26.67,,93750.0,,14.3,3
+Research Analyst,powerpoint,15,60,25.0,,93750.0,,16.5,4
+Research Analyst,spss,15,60,25.0,,93750.0,,5.8,4
+Research Analyst,word,15,60,25.0,,93750.0,,11.2,4
+Research Scientist,python,32,80,40.0,174500.0,140750.0,23.98,9.4,1
+Research Scientist,machine_learning,31,80,38.75,137250.0,140750.0,-2.49,12.5,2
+Research Scientist,programming,29,80,36.25,184000.0,140750.0,30.73,9.8,3
+Research Scientist,r,25,80,31.25,100000.0,140750.0,-28.95,14.6,4
+Research Scientist,c++,21,80,26.25,184000.0,140750.0,30.73,7.4,5
+Research Scientist,cloud,20,80,25.0,,140750.0,,4.8,6
+Research Scientist,ai,18,80,22.5,137250.0,140750.0,-2.49,15.3,7
+Sales Engineer,slack,49,102,48.04,,162500.0,,2.2,1
+Sales Engineer,twilio,49,102,48.04,,162500.0,,2.2,1
+Sales Engineer,saas,44,102,43.14,,162500.0,,2.9,3
+Sales Engineer,cloud,35,102,34.31,162500.0,162500.0,0.0,3.8,4
+Sales Engineer,jira,20,102,19.61,,162500.0,,1.4,5
+Senior Analyst,sql,218,463,47.08,82250.0,89250.0,-7.84,7.7,1
+Senior Analyst,excel,203,463,43.84,87000.0,89250.0,-2.52,8.7,2
+Senior Analyst,tableau,118,463,25.49,148000.0,89250.0,65.83,9.6,3
+Senior Analyst,microsoft,113,463,24.41,92000.0,89250.0,3.08,5.7,4
+Senior Analyst,powerpoint,93,463,20.09,87000.0,89250.0,-2.52,9.2,5
+Senior Analyst,python,89,463,19.22,107500.0,89250.0,20.45,6.9,6
+Senior Analyst,r,84,463,18.14,,89250.0,,9.2,7
+Senior Analyst,bi,46,463,9.94,107500.0,89250.0,20.45,7.4,8
+Senior Analyst,saas,44,463,9.5,89250.0,89250.0,0.0,6.7,9
+Senior Analyst,go,41,463,8.86,,89250.0,,4.7,10
+Senior Analyst,cloud,38,463,8.21,107500.0,89250.0,20.45,7.1,11
+Senior Analyst,nuix,38,463,8.21,,89250.0,,0.3,11
+Senior Analyst,programming,37,463,7.99,86750.0,89250.0,-2.8,8.6,13
+Senior Analyst,looker,36,463,7.78,148000.0,89250.0,65.83,5.7,14
+Senior Analyst,etl,35,463,7.56,,89250.0,,4.3,15
+Senior Analyst,backend,33,463,7.13,65000.0,89250.0,-27.17,1.8,16
+Senior Analyst,word,30,463,6.48,92000.0,89250.0,3.08,9.8,17
+Senior Analyst,database,29,463,6.26,125000.0,89250.0,40.06,11.1,18
+Senior Analyst,agile,27,463,5.83,98500.0,89250.0,10.36,7.8,19
+Senior Analyst,jira,23,463,4.97,89500.0,89250.0,0.28,9.5,20
+Senior Analyst,microstrategy,22,463,4.75,,89250.0,,6.9,21
+Senior Analyst,powerbi,21,463,4.54,148000.0,89250.0,65.83,7.6,22
+Senior Analyst,sas,19,463,4.1,,89250.0,,23.8,23
+Senior Analyst,power_bi,18,463,3.89,,89250.0,,14.8,24
+Senior Analyst,coding,17,463,3.67,71000.0,89250.0,-20.45,10.8,25
+Senior Analyst,oracle,17,463,3.67,107500.0,89250.0,20.45,9.8,25
+Senior Analyst,aws,16,463,3.46,,89250.0,,4.6,27
+Senior Compensation Consultant,excel,30,30,100.0,,,,0.4,1
+Senior Compensation Consultant,gdpr,30,30,100.0,,,,0.4,1
+Senior Compensation Consultant,agile,30,30,100.0,,,,0.4,1
+Software Developer,sql,221,459,48.15,80500.0,90500.0,-11.05,16.1,1
+Software Developer,agile,178,459,38.78,90000.0,90500.0,-0.55,8.7,2
+Software Developer,programming,168,459,36.6,95750.0,90500.0,5.8,20.6,3
+Software Developer,c,165,459,35.95,86000.0,90500.0,-4.97,8.7,4
+Software Developer,javascript,161,459,35.08,86000.0,90500.0,-4.97,11.6,5
+Software Developer,java,150,459,32.68,99500.0,90500.0,9.94,6.4,6
+Software Developer,cloud,132,459,28.76,95000.0,90500.0,4.97,6.5,7
+Software Developer,aws,130,459,28.32,93000.0,90500.0,2.76,7.2,8
+Software Developer,git,112,459,24.4,100000.0,90500.0,10.5,9.2,9
+Software Developer,database,108,459,23.53,92500.0,90500.0,2.21,16.5,10
+Software Developer,microsoft,107,459,23.31,84750.0,90500.0,-6.35,8.9,11
+Software Developer,python,106,459,23.09,95000.0,90500.0,4.97,8.3,12
+Software Developer,coding,103,459,22.44,74500.0,90500.0,-17.68,10.7,13
+Software Developer,server,88,459,19.17,86750.0,90500.0,-4.14,10.1,14
+Software Developer,docker,71,459,15.47,93750.0,90500.0,3.59,9.2,15
+Software Developer,azure,67,459,14.6,95000.0,90500.0,4.97,9.7,16
+Software Developer,devops,66,459,14.38,83500.0,90500.0,-7.73,6.5,17
+Software Developer,css,58,459,12.64,74500.0,90500.0,-17.68,8.6,18
+Software Developer,linux,58,459,12.64,98500.0,90500.0,8.84,12.6,18
+Software Developer,html,57,459,12.42,80500.0,90500.0,-11.05,14.2,20
+Software Developer,ci/cd,57,459,12.42,99500.0,90500.0,9.94,4.6,20
+Software Developer,scrum,54,459,11.76,88500.0,90500.0,-2.21,9.0,22
+Software Developer,mysql,53,459,11.55,83250.0,90500.0,-8.01,22.3,23
+Software Developer,jira,53,459,11.55,80500.0,90500.0,-11.05,5.4,23
+Software Developer,oracle,52,459,11.33,86500.0,90500.0,-4.42,4.9,25
+Software Developer,go,51,459,11.11,84500.0,90500.0,-6.63,10.8,26
+Software Developer,node.js,49,459,10.68,95000.0,90500.0,4.97,10.5,27
+Software Developer,vb.net,48,459,10.46,60500.0,90500.0,-33.15,8.5,28
+Software Developer,word,46,459,10.02,56000.0,90500.0,-38.12,9.2,29
+Software Developer,backend,42,459,9.15,108000.0,90500.0,19.34,12.8,30
+Software Developer,asp.net,41,459,8.93,103000.0,90500.0,13.81,6.0,31
+Software Developer,postgresql,41,459,8.93,69000.0,90500.0,-23.76,13.3,31
+Software Developer,back-end,38,459,8.28,104000.0,90500.0,14.92,10.8,33
+Software Developer,ruby,35,459,7.63,91500.0,90500.0,1.1,14.5,34
+Software Developer,ssis,34,459,7.41,56000.0,90500.0,-38.12,9.1,35
+Software Developer,excel,34,459,7.41,56000.0,90500.0,-38.12,12.1,35
+Software Developer,nosql,34,459,7.41,69000.0,90500.0,-23.76,7.7,35
+Software Developer,php,32,459,6.97,97500.0,90500.0,7.73,8.2,38
+Software Developer,ssrs,32,459,6.97,56000.0,90500.0,-38.12,9.1,38
+Software Developer,jquery,32,459,6.97,83000.0,90500.0,-8.29,14.7,38
+Software Developer,outlook,32,459,6.97,56000.0,90500.0,-38.12,10.8,38
+Software Developer,powerpoint,31,459,6.75,56000.0,90500.0,-38.12,11.1,42
+Software Developer,c++,29,459,6.32,84750.0,90500.0,-6.35,7.9,43
+Software Developer,html5,27,459,5.88,76500.0,90500.0,-15.47,7.6,44
+Software Developer,visio,26,459,5.66,56000.0,90500.0,-38.12,12.8,45
+Software Developer,json,25,459,5.45,99250.0,90500.0,9.67,5.6,46
+Software Developer,shell,24,459,5.23,,90500.0,,5.5,47
+Software Developer,r,24,459,5.23,146500.0,90500.0,61.88,6.0,47
+Software Developer,ai,24,459,5.23,82750.0,90500.0,-8.56,4.9,47
+Software Developer,ibm,22,459,4.79,83500.0,90500.0,-7.73,1.4,50
+Software Developer,frontend,21,459,4.58,82750.0,90500.0,-8.56,8.7,51
+Software Developer,github,21,459,4.58,94250.0,90500.0,4.14,4.1,51
+Software Developer,perl,21,459,4.58,83000.0,90500.0,-8.29,11.1,51
+Software Developer,saas,20,459,4.36,133750.0,90500.0,47.79,9.5,54
+Software Developer,machine_learning,19,459,4.14,109000.0,90500.0,20.44,8.2,55
+Software Developer,xml,18,459,3.92,154750.0,90500.0,70.99,6.3,56
+Software Developer,pl/sql,18,459,3.92,,90500.0,,4.1,56
+Software Developer,apache,17,459,3.7,74500.0,90500.0,-17.68,5.9,58
+Software Developer,unix/linux,16,459,3.49,,90500.0,,1.2,59
+Software Developer,mongodb,16,459,3.49,,90500.0,,6.7,59
+Software Development Engineer,cloud,316,506,62.45,101500.0,109500.0,-7.31,6.5,1
+Software Development Engineer,python,253,506,50.0,106750.0,109500.0,-2.51,5.8,2
+Software Development Engineer,programming,251,506,49.6,117000.0,109500.0,6.85,5.6,3
+Software Development Engineer,java,191,506,37.75,108500.0,109500.0,-0.91,8.6,4
+Software Development Engineer,coding,177,506,34.98,99500.0,109500.0,-9.13,9.0,5
+Software Development Engineer,agile,166,506,32.81,105500.0,109500.0,-3.65,7.4,6
+Software Development Engineer,docker,166,506,32.81,102500.0,109500.0,-6.39,2.8,6
+Software Development Engineer,aws,140,506,27.67,107500.0,109500.0,-1.83,8.5,8
+Software Development Engineer,sql,136,506,26.88,95000.0,109500.0,-13.24,6.6,9
+Software Development Engineer,ci/cd,122,506,24.11,107500.0,109500.0,-1.83,6.9,10
+Software Development Engineer,c,102,506,20.16,105500.0,109500.0,-3.65,8.8,11
+Software Development Engineer,javascript,99,506,19.57,102500.0,109500.0,-6.39,8.9,12
+Software Development Engineer,linux,88,506,17.39,106000.0,109500.0,-3.2,3.1,13
+Software Development Engineer,ai,81,506,16.01,125000.0,109500.0,14.16,11.4,14
+Software Development Engineer,database,77,506,15.22,79500.0,109500.0,-27.4,8.0,15
+Software Development Engineer,postgresql,75,506,14.82,,109500.0,,3.2,16
+Software Development Engineer,ml,73,506,14.43,,109500.0,,12.7,17
+Software Development Engineer,selenium,70,506,13.83,107500.0,109500.0,-1.83,6.9,18
+Software Development Engineer,nosql,62,506,12.25,102500.0,109500.0,-6.39,11.0,19
+Software Development Engineer,azure,62,506,12.25,107500.0,109500.0,-1.83,9.7,19
+Software Development Engineer,backend,61,506,12.06,111500.0,109500.0,1.83,12.1,21
+Software Development Engineer,server,60,506,11.86,107500.0,109500.0,-1.83,5.2,22
+Software Development Engineer,saas,55,506,10.87,,109500.0,,4.6,23
+Software Development Engineer,scrum,54,506,10.67,139000.0,109500.0,26.94,12.3,24
+Software Development Engineer,go,54,506,10.67,105500.0,109500.0,-3.65,7.0,24
+Software Development Engineer,mongodb,53,506,10.47,,109500.0,,2.5,26
+Software Development Engineer,gcp,50,506,9.88,,109500.0,,8.6,27
+Software Development Engineer,node.js,50,506,9.88,97500.0,109500.0,-10.96,5.3,27
+Software Development Engineer,git,49,506,9.68,101750.0,109500.0,-7.08,4.6,29
+Software Development Engineer,word,45,506,8.89,169500.0,109500.0,54.79,13.1,30
+Software Development Engineer,mysql,44,506,8.7,95500.0,109500.0,-12.79,4.6,31
+Software Development Engineer,bloomberg,43,506,8.5,169500.0,109500.0,54.79,12.8,32
+Software Development Engineer,devops,39,506,7.71,108500.0,109500.0,-0.91,7.9,33
+Software Development Engineer,machine_learning,38,506,7.51,122500.0,109500.0,11.87,7.7,34
+Software Development Engineer,ruby,37,506,7.31,,109500.0,,3.9,35
+Software Development Engineer,redis,35,506,6.92,111500.0,109500.0,1.83,4.7,36
+Software Development Engineer,c++,33,506,6.52,122500.0,109500.0,11.87,6.1,37
+Software Development Engineer,html,30,506,5.93,79500.0,109500.0,-27.4,10.5,38
+Software Development Engineer,jira,30,506,5.93,106000.0,109500.0,-3.2,3.3,38
+Software Development Engineer,no-sql,29,506,5.73,,109500.0,,2.4,40
+Software Development Engineer,microsoft,29,506,5.73,89500.0,109500.0,-18.26,5.2,40
+Software Development Engineer,xml,28,506,5.53,,109500.0,,7.3,42
+Software Development Engineer,github,28,506,5.53,97500.0,109500.0,-10.96,5.6,42
+Software Development Engineer,json,26,506,5.14,,109500.0,,6.3,44
+Software Development Engineer,graphql,24,506,4.74,,109500.0,,7.8,45
+Software Development Engineer,frontend,22,506,4.35,,109500.0,,7.5,46
+Software Development Engineer,shell,22,506,4.35,,109500.0,,9.0,46
+Software Development Engineer,kotlin,21,506,4.15,97500.0,109500.0,-10.96,8.0,48
+Software Development Engineer,cicd,20,506,3.95,85000.0,109500.0,-22.37,5.5,49
+Software Development Engineer,bash,19,506,3.75,82250.0,109500.0,-24.89,3.4,50
+Software Development Engineer,iot,19,506,3.75,106000.0,109500.0,-3.2,6.0,50
+Software Development Engineer,css,18,506,3.56,79500.0,109500.0,-27.4,12.0,52
+Software Development Engineer,linux/unix,18,506,3.56,85000.0,109500.0,-22.37,2.1,52
+Software Development Engineer,spark,18,506,3.56,,109500.0,,10.3,52
+Software Development Engineer,powershell,17,506,3.36,82250.0,109500.0,-24.89,2.2,55
+Software Development Engineer,back-end,16,506,3.16,99500.0,109500.0,-9.13,4.5,56
+Software Development Engineer,golang,15,506,2.96,122250.0,109500.0,11.64,9.1,57
+Software Development Engineer,kanban,15,506,2.96,,109500.0,,8.8,57
+Software Engineer,cloud,3671,8112,45.25,126000.0,127500.0,-1.18,6.0,1
+Software Engineer,aws,3132,8112,38.61,130500.0,127500.0,2.35,6.6,2
+Software Engineer,java,2825,8112,34.82,127500.0,127500.0,0.0,7.7,3
+Software Engineer,agile,2712,8112,33.43,117500.0,127500.0,-7.84,6.7,4
+Software Engineer,javascript,2702,8112,33.31,127750.0,127500.0,0.2,7.2,5
+Software Engineer,python,2684,8112,33.09,141000.0,127500.0,10.59,8.5,6
+Software Engineer,programming,2641,8112,32.56,124000.0,127500.0,-2.75,7.3,7
+Software Engineer,sql,1894,8112,23.35,110250.0,127500.0,-13.53,8.2,8
+Software Engineer,backend,1675,8112,20.65,151500.0,127500.0,18.82,8.6,9
+Software Engineer,docker,1670,8112,20.59,128500.0,127500.0,0.78,6.0,10
+Software Engineer,go,1554,8112,19.16,158250.0,127500.0,24.12,7.0,11
+Software Engineer,postgresql,1541,8112,19.0,147000.0,127500.0,15.29,6.9,12
+Software Engineer,c,1478,8112,18.22,105000.0,127500.0,-17.65,6.1,13
+Software Engineer,azure,1329,8112,16.38,120000.0,127500.0,-5.88,4.5,14
+Software Engineer,database,1282,8112,15.8,122000.0,127500.0,-4.31,9.8,15
+Software Engineer,saas,1198,8112,14.77,131000.0,127500.0,2.75,4.6,16
+Software Engineer,ruby,1179,8112,14.53,160500.0,127500.0,25.88,5.7,17
+Software Engineer,ci/cd,1178,8112,14.52,123500.0,127500.0,-3.14,4.9,18
+Software Engineer,node.js,1094,8112,13.49,133500.0,127500.0,4.71,7.1,19
+Software Engineer,git,1044,8112,12.87,114250.0,127500.0,-10.39,6.8,20
+Software Engineer,coding,1029,8112,12.68,110250.0,127500.0,-13.53,7.3,21
+Software Engineer,devops,973,8112,11.99,122250.0,127500.0,-4.12,5.0,22
+Software Engineer,server,967,8112,11.92,115000.0,127500.0,-9.8,4.7,23
+Software Engineer,mysql,886,8112,10.92,153000.0,127500.0,20.0,7.6,24
+Software Engineer,scrum,876,8112,10.8,115000.0,127500.0,-9.8,4.8,25
+Software Engineer,css,876,8112,10.8,122500.0,127500.0,-3.92,8.1,25
+Software Engineer,frontend,864,8112,10.65,155000.0,127500.0,21.57,8.8,27
+Software Engineer,linux,850,8112,10.48,113250.0,127500.0,-11.18,6.1,28
+Software Engineer,microsoft,831,8112,10.24,108000.0,127500.0,-15.29,4.1,29
+Software Engineer,html,808,8112,9.96,122000.0,127500.0,-4.31,7.2,30
+Software Engineer,nosql,799,8112,9.85,149500.0,127500.0,17.25,5.5,31
+Software Engineer,golang,730,8112,9.0,137000.0,127500.0,7.45,4.7,32
+Software Engineer,redis,690,8112,8.51,131500.0,127500.0,3.14,5.2,33
+Software Engineer,graphql,646,8112,7.96,160500.0,127500.0,25.88,6.2,34
+Software Engineer,c++,642,8112,7.91,132500.0,127500.0,3.92,8.7,35
+Software Engineer,mongodb,636,8112,7.84,160250.0,127500.0,25.69,6.2,36
+Software Engineer,gcp,609,8112,7.51,130000.0,127500.0,1.96,6.6,37
+Software Engineer,machine_learning,599,8112,7.38,158500.0,127500.0,24.31,9.3,38
+Software Engineer,back-end,560,8112,6.9,128250.0,127500.0,0.59,6.6,39
+Software Engineer,ai,497,8112,6.13,138250.0,127500.0,8.43,6.9,40
+Software Engineer,github,493,8112,6.08,125000.0,127500.0,-1.96,5.7,41
+Software Engineer,scala,404,8112,4.98,150000.0,127500.0,17.65,8.1,42
+Software Engineer,spark,404,8112,4.98,131250.0,127500.0,2.94,10.1,42
+Software Engineer,php,378,8112,4.66,120000.0,127500.0,-5.88,7.8,44
+Software Engineer,jira,356,8112,4.39,112000.0,127500.0,-12.16,6.3,45
+Software Engineer,kotlin,347,8112,4.28,120000.0,127500.0,-5.88,10.7,46
+Software Engineer,json,337,8112,4.15,125500.0,127500.0,-1.57,6.1,47
+Software Engineer,asp.net,326,8112,4.02,104250.0,127500.0,-18.24,4.4,48
+Software Engineer,apache,303,8112,3.74,150000.0,127500.0,17.65,5.3,49
+Software Engineer,jquery,285,8112,3.51,123000.0,127500.0,-3.53,4.6,50
+Software Engineer,ios,281,8112,3.46,127500.0,127500.0,0.0,10.7,51
+Software Engineer,vue,271,8112,3.34,117500.0,127500.0,-7.84,7.7,52
+Software Engineer,codebase,270,8112,3.33,149000.0,127500.0,16.86,9.0,53
+Software Engineer,html5,267,8112,3.29,118500.0,127500.0,-7.06,7.1,54
+Software Engineer,hadoop,248,8112,3.06,128500.0,127500.0,0.78,4.7,55
+Software Engineer,oracle,228,8112,2.81,104000.0,127500.0,-18.43,7.7,56
+Software Engineer,datadog,212,8112,2.61,125000.0,127500.0,-1.96,3.3,57
+Software Engineer,ml,203,8112,2.5,141000.0,127500.0,10.59,13.6,58
+Software Engineer,xml,195,8112,2.4,100500.0,127500.0,-21.18,5.6,59
+Software Engineer,etl,192,8112,2.37,116500.0,127500.0,-8.63,9.2,60
+Software Engineer,excel,191,8112,2.35,119500.0,127500.0,-6.27,8.8,61
+Software Engineer,c/c++,187,8112,2.31,136500.0,127500.0,7.06,8.3,62
+Software Engineer,kanban,187,8112,2.31,100500.0,127500.0,-21.18,4.1,62
+Software Engineer,shell,179,8112,2.21,121500.0,127500.0,-4.71,5.9,64
+Software Engineer,bash,178,8112,2.19,121500.0,127500.0,-4.71,4.0,65
+Software Engineer,rust,173,8112,2.13,160750.0,127500.0,26.08,5.0,66
+Software Engineer,r,165,8112,2.03,103250.0,127500.0,-19.02,10.8,67
+Software Engineer,ember.js,163,8112,2.01,150500.0,127500.0,18.04,2.9,68
+Software Engineer,unix,162,8112,2.0,122000.0,127500.0,-4.31,4.9,69
+Software Engineer,swift,150,8112,1.85,123750.0,127500.0,-2.94,8.4,70
+Software Engineer,slack,148,8112,1.82,112000.0,127500.0,-12.16,7.3,71
+Software Engineer,vue.js,137,8112,1.69,133250.0,127500.0,4.51,9.9,72
+Software Engineer,airflow,132,8112,1.63,172250.0,127500.0,35.1,6.9,73
+Software Engineer,ajax,126,8112,1.55,91750.0,127500.0,-28.04,3.9,74
+Software Engineer,terminal,125,8112,1.54,150500.0,127500.0,18.04,7.7,75
+Software Engineer,bitbucket,114,8112,1.41,112000.0,127500.0,-12.16,5.7,76
+Software Engineer,gitlab,114,8112,1.41,132500.0,127500.0,3.92,7.9,76
+Software Engineer,snowflake,111,8112,1.37,149500.0,127500.0,17.25,10.5,78
+Software Engineer,agile/scrum,109,8112,1.34,94000.0,127500.0,-26.27,9.3,79
+Software Engineer,redshift,106,8112,1.31,127250.0,127500.0,-0.2,9.3,80
+Software Engineer,mongo,96,8112,1.18,97000.0,127500.0,-23.92,7.1,81
+Software Engineer,selenium,93,8112,1.15,107000.0,127500.0,-16.08,9.4,82
+Software Engineer,sass,92,8112,1.13,143500.0,127500.0,12.55,6.7,83
+Software Engineer,paas,91,8112,1.12,116750.0,127500.0,-8.43,3.8,84
+Software Engineer,iot,91,8112,1.12,118000.0,127500.0,-7.45,8.1,84
+Software Engineer,ai/ml,89,8112,1.1,176500.0,127500.0,38.43,9.5,86
+Software Engineer,bigquery,86,8112,1.06,102500.0,127500.0,-19.61,8.9,87
+Software Engineer,javascript/typescript,82,8112,1.01,160500.0,127500.0,25.88,6.9,88
+Software Engineer,warehousing,80,8112,0.99,89000.0,127500.0,-30.2,5.7,89
+Software Engineer,splunk,79,8112,0.97,87500.0,127500.0,-31.37,7.1,90
+Software Engineer,tensorflow,75,8112,0.92,141000.0,127500.0,10.59,13.4,91
+Software Engineer,ubuntu,74,8112,0.91,132250.0,127500.0,3.73,3.9,92
+Software Engineer,powershell,73,8112,0.9,98000.0,127500.0,-23.14,4.9,93
+Software Engineer,word,72,8112,0.89,66750.0,127500.0,-47.65,10.3,94
+Software Engineer,aurora,70,8112,0.86,127000.0,127500.0,-0.39,10.8,95
+Software Engineer,nlp,68,8112,0.84,166500.0,127500.0,30.59,5.9,96
+Software Engineer,fullstack,65,8112,0.8,154000.0,127500.0,20.78,5.6,97
+Software Engineer,ibm,59,8112,0.73,118500.0,127500.0,-7.06,2.8,98
+Software Engineer,cicd,58,8112,0.71,105750.0,127500.0,-17.06,5.4,99
+Software Engineer,data_lake,55,8112,0.68,120000.0,127500.0,-5.88,10.3,100
+Software Engineer,gdpr,53,8112,0.65,101250.0,127500.0,-20.59,13.8,101
+Software Engineer,linux/unix,52,8112,0.64,136000.0,127500.0,6.67,4.7,102
+Software Engineer,perl,51,8112,0.63,121500.0,127500.0,-4.71,5.2,103
+Software Engineer,iaas,49,8112,0.6,125500.0,127500.0,-1.57,2.6,104
+Software Engineer,bi,45,8112,0.55,78000.0,127500.0,-38.82,3.9,105
+Software Engineer,sap,45,8112,0.55,123000.0,127500.0,-3.53,2.6,105
+Software Engineer,unix/linux,45,8112,0.55,109750.0,127500.0,-13.92,6.8,105
+Software Engineer,vb.net,42,8112,0.52,95000.0,127500.0,-25.49,4.5,108
+Software Engineer,atlassian,38,8112,0.47,88000.0,127500.0,-30.98,15.2,109
+Software Engineer,mssql,36,8112,0.44,112000.0,127500.0,-12.16,10.1,110
+Software Engineer,pytorch,34,8112,0.42,144500.0,127500.0,13.33,15.0,111
+Software Engineer,pandas,33,8112,0.41,149500.0,127500.0,17.25,9.6,112
+Software Engineer,no-sql,33,8112,0.41,160250.0,127500.0,25.69,5.8,112
+Software Engineer,tableau,32,8112,0.39,127500.0,127500.0,0.0,8.0,114
+Software Engineer,pl/sql,26,8112,0.32,110750.0,127500.0,-13.14,9.0,115
+Software Engineer,bloomberg,26,8112,0.32,134500.0,127500.0,5.49,15.4,115
+Software Engineer,numpy,24,8112,0.3,141000.0,127500.0,10.59,8.0,117
+Software Engineer,scrum/agile,24,8112,0.3,94250.0,127500.0,-26.08,3.2,117
+Software Engineer,powerpoint,23,8112,0.28,64500.0,127500.0,-49.41,4.9,119
+Software Engineer,dart,22,8112,0.27,122000.0,127500.0,-4.31,17.3,120
+Software Engineer,scikit-learn,21,8112,0.26,122750.0,127500.0,-3.73,11.8,121
+Software Engineer,looker,20,8112,0.25,173000.0,127500.0,35.69,4.3,122
+Software Engineer,visio,20,8112,0.25,63250.0,127500.0,-50.39,3.5,122
+Software Engineer,matlab,19,8112,0.23,115250.0,127500.0,-9.61,2.8,124
+Software Engineer,ssis,18,8112,0.22,72750.0,127500.0,-42.94,8.7,125
+Software Engineer,sharepoint,18,8112,0.22,121000.0,127500.0,-5.1,4.5,125
+Software Engineer,twilio,17,8112,0.21,128500.0,127500.0,0.78,24.9,127
+Software Engineer,ssrs,17,8112,0.21,76500.0,127500.0,-40.0,7.8,127
+Software Engineer,keras,16,8112,0.2,132500.0,127500.0,3.92,13.9,129
+Software Engineer,visual_basic,16,8112,0.2,88750.0,127500.0,-30.39,7.8,129
+Software Engineer,data_lakes,16,8112,0.2,165250.0,127500.0,29.61,4.1,129
+Solutions Engineer,cloud,61,81,75.31,131000.0,131000.0,0.0,1.4,1
+Solutions Engineer,sql,59,81,72.84,131000.0,131000.0,0.0,3.3,2
+Solutions Engineer,python,57,81,70.37,131000.0,131000.0,0.0,2.3,3
+Solutions Engineer,aws,50,81,61.73,131000.0,131000.0,0.0,1.9,4
+Solutions Engineer,javascript,38,81,46.91,,131000.0,,1.9,5
+Solutions Engineer,spark,30,81,37.04,,131000.0,,0.7,6
+Solutions Engineer,nosql,29,81,35.8,,131000.0,,0.5,7
+Solutions Engineer,saas,28,81,34.57,,131000.0,,1.8,8
+Solutions Engineer,azure,27,81,33.33,134500.0,131000.0,2.67,0.7,9
+Solutions Engineer,microsoft,27,81,33.33,,131000.0,,1.7,9
+Solutions Engineer,java,26,81,32.1,,131000.0,,0.5,11
+Solutions Engineer,database,23,81,28.4,,131000.0,,1.8,12
+Solutions Engineer,hadoop,23,81,28.4,,131000.0,,0.4,12
+Solutions Engineer,ai,22,81,27.16,103000.0,131000.0,-21.37,2.1,14
+Solutions Engineer,graphql,22,81,27.16,,131000.0,,1.5,14
+Solutions Engineer,coding,18,81,22.22,,131000.0,,3.9,16
+Solutions Engineer,postgresql,17,81,20.99,134500.0,131000.0,2.67,2.0,17
+Solutions Engineer,mysql,16,81,19.75,134500.0,131000.0,2.67,2.1,18
+Solutions Engineer,oracle,15,81,18.52,,131000.0,,3.4,19
+System Engineer,cloud,36,81,44.44,105000.0,116500.0,-9.87,10.8,1
+System Engineer,server,25,81,30.86,105000.0,116500.0,-9.87,14.7,2
+System Engineer,azure,23,81,28.4,124500.0,116500.0,6.87,7.4,3
+System Engineer,linux,22,81,27.16,135500.0,116500.0,16.31,12.9,4
+System Engineer,microsoft,20,81,24.69,106500.0,116500.0,-8.58,8.6,5
+System Engineer,powershell,18,81,22.22,101000.0,116500.0,-13.3,8.6,6
+System Engineer,python,18,81,22.22,135500.0,116500.0,16.31,12.9,6
+System Engineer,aws,16,81,19.75,121000.0,116500.0,3.86,12.8,8
+Systems Analyst,agile,134,416,32.21,94000.0,93000.0,1.08,8.3,1
+Systems Analyst,sql,114,416,27.4,91250.0,93000.0,-1.88,11.6,2
+Systems Analyst,cloud,113,416,27.16,92500.0,93000.0,-0.54,4.6,3
+Systems Analyst,excel,111,416,26.68,93000.0,93000.0,0.0,8.5,4
+Systems Analyst,microsoft,87,416,20.91,91000.0,93000.0,-2.15,9.5,5
+Systems Analyst,visio,67,416,16.11,93750.0,93000.0,0.81,6.7,6
+Systems Analyst,word,58,416,13.94,93250.0,93000.0,0.27,9.0,7
+Systems Analyst,powerpoint,52,416,12.5,93000.0,93000.0,0.0,8.4,8
+Systems Analyst,database,52,416,12.5,94000.0,93000.0,1.08,12.9,8
+Systems Analyst,oracle,51,416,12.26,93500.0,93000.0,0.54,5.3,10
+Systems Analyst,scrum,48,416,11.54,94750.0,93000.0,1.88,9.6,11
+Systems Analyst,saas,44,416,10.58,,93000.0,,7.1,12
+Systems Analyst,azure,43,416,10.34,73250.0,93000.0,-21.24,5.1,13
+Systems Analyst,outlook,37,416,8.89,90500.0,93000.0,-2.69,7.3,14
+Systems Analyst,jira,36,416,8.65,96500.0,93000.0,3.76,6.5,15
+Systems Analyst,aws,34,416,8.17,96500.0,93000.0,3.76,3.5,16
+Systems Analyst,server,32,416,7.69,77250.0,93000.0,-16.94,7.4,17
+Systems Analyst,ai,31,416,7.45,,93000.0,,5.2,18
+Systems Analyst,gdpr,30,416,7.21,,93000.0,,3.1,19
+Systems Analyst,programming,25,416,6.01,94000.0,93000.0,1.08,12.2,20
+Systems Analyst,html,23,416,5.53,,93000.0,,3.9,21
+Systems Analyst,go,21,416,5.05,88500.0,93000.0,-4.84,5.1,22
+Systems Analyst,css,21,416,5.05,,93000.0,,2.7,22
+Systems Analyst,sap,20,416,4.81,108000.0,93000.0,16.13,8.2,24
+Systems Analyst,xml,19,416,4.57,94250.0,93000.0,1.34,4.5,25
+Systems Analyst,power_bi,16,416,3.85,,93000.0,,10.1,26
+Systems Analyst,java,16,416,3.85,80000.0,93000.0,-13.98,12.3,26
+Systems Analyst,tableau,15,416,3.61,,93000.0,,10.9,28
+User Experience Researcher,agile,45,132,34.09,131500.0,104500.0,25.84,5.1,1
+Ux Researcher,excel,692,897,77.15,102500.0,138000.0,-25.72,0.1,1
+Ux Researcher,cloud,41,897,4.57,,138000.0,,4.4,2
+Ux Researcher,agile,35,897,3.9,104000.0,138000.0,-24.64,8.2,3
+Ux Researcher,microsoft,27,897,3.01,,138000.0,,2.4,4
+Ux Researcher,go,22,897,2.45,,138000.0,,2.9,5
+Ux Researcher,html,22,897,2.45,,138000.0,,2.0,5
+Ux Researcher,javascript,22,897,2.45,,138000.0,,2.0,5
+Ux Researcher,aws,22,897,2.45,,138000.0,,2.8,5
+Ux Researcher,azure,22,897,2.45,,138000.0,,2.8,5
+Ux Researcher,css,22,897,2.45,,138000.0,,2.0,5
+Ux Researcher,saas,16,897,1.78,,138000.0,,8.5,11
