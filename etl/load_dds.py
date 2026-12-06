@@ -2,6 +2,9 @@ import ast
 import pandas as pd
 from sqlalchemy import create_engine, text
 import os
+from pathlib import Path
+
+DDS_DDL_PATH = Path(__file__).resolve().parent.parent / "sql" / "02a_dds_ddl.sql"
 
 DB_URL = os.getenv(
     "DB_URL",
@@ -104,8 +107,10 @@ def run_dds_etl():
 
     df_skills = pd.DataFrame(skill_rows)
 
-    print("3. Loading cleaned tables into DDS layer (PostgreSQL)...")
+    print("3. Initializing DDS tables and loading cleaned records (PostgreSQL)...")
+    ddl_sql = DDS_DDL_PATH.read_text(encoding="utf-8")
     with engine.begin() as conn:
+        conn.execute(text(ddl_sql))
         conn.execute(text("TRUNCATE TABLE dds.vacancy_skills, dds.vacancies CASCADE;"))
 
     df[vacancies_cols].to_sql("vacancies", engine, schema="dds", if_exists="append", index=False, chunksize=2000)
